@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning</title>
+      <description>有一个核心矛盾摆在这里：你想训练一个通用AI智能体，让它既能修代码、又能操作终端、又能处理办公自动化任务——但如果你分别训练三个专家模型再合并，整个流程很笨重，而且合并本身就是一门学问。反过来，如果你直接用强化学习在多个任务上联合训练一个统一的策略，又面临一堆工程和算法上的难题。这篇来自中国科学院自动化研究所与华为的论文，提出了一个叫做Maco-RL的框架，专门解决这个"混合任务强化学习如何规模化"的问题。</description>
+      <link>https://arxiv.org/abs/2611.34703</link>
+      <guid isPermaLink="false">2026-11-30-maco-rl-scaling-agent-capabilities-with-mixed-task-reinforce-2c94e341.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 04:13:44 +0000</pubDate>
+      <itunes:duration>922</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-maco-rl-scaling-agent-capabilities-with-mixed-task-reinforce-2c94e341.mp3" length="5536368" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction</title>
+      <description>当前交互式世界模型面临的核心挑战，是在长时间互动中保持其生成世界的可靠性、一致性和记忆能力。尽管我们看到许多模型在短时间内能生成高质量的视觉内容并响应用户的即时动作，但这些表现并不能证明它们在持续使用下依然稳定。比如，当用户在生成的世界中进行一系列复杂的移动和转向后，场景布局可能会逐渐漂移，物体状态会意外改变，甚至之前操作留下的痕迹在用户返回旧地点时会凭空消失。更严重的是，如果这些生成出的观察结果又被用来指导后续的动作，那么整个互动过程的连贯性就会大打折扣。现有的一些基准测试，比如WBench和WorldRoamBench，已经开始关注多轮控制、场景一致性、物理规律和记忆能力，但它们通常只评估</description>
+      <link>https://arxiv.org/abs/2611.36088</link>
+      <guid isPermaLink="false">2026-11-30-longwm-bench-benchmarking-persistent-and-navigable-worlds-ov-473de373.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 04:10:37 +0000</pubDate>
+      <itunes:duration>1015</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-longwm-bench-benchmarking-persistent-and-navigable-worlds-ov-473de373.mp3" length="6090336" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization</title>
+      <description>有一类模型改进方法，做到最后你会发现，它把所有的收益都留在了"架子"上，而不是模型本身。这就是这篇论文真正想解决的问题。</description>
+      <link>https://arxiv.org/abs/2611.24578</link>
+      <guid isPermaLink="false">2026-11-30-basersi-recursive-self-improvement-of-a-base-vision-language-fd013031.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 04:05:33 +0000</pubDate>
+      <itunes:duration>923</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-basersi-recursive-self-improvement-of-a-base-vision-language-fd013031.mp3" length="5538816" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems</title>
+      <description>机器人在一个陌生房间里找了半天钥匙，终于找到了，然后下次再进这个房间，它又从零开始找——这就是当前大多数导航系统面临的核心痛点。这篇论文要解决的，正是这个问题：如何让机器人把探索过程中积累的空间知识持久地保存下来，并且在下一次任务、下一个目标、甚至重新启动之后，还能高效地调用这些记忆。</description>
+      <link>https://arxiv.org/abs/2611.29912</link>
+      <guid isPermaLink="false">2026-11-30-supernav-1-5-structured-spatial-memory-for-agentic-navigatio-4342d95f.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 04:02:13 +0000</pubDate>
+      <itunes:duration>896</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-supernav-1-5-structured-spatial-memory-for-agentic-navigatio-4342d95f.mp3" length="5377680" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?</title>
+      <description>专业后期制作里有一个痛点，长期以来只能靠调色师的经验硬撑：一段拍摄素材的Log曲线信息丢失了，没有元数据，你怎么知道这段视频是用哪条Log曲线拍的？这篇论文就是专门来测量当前多模态大模型能不能解决这个问题的。</description>
+      <link>https://arxiv.org/abs/2611.32172</link>
+      <guid isPermaLink="false">2026-11-30-mediastormbench-cameralog-can-multimodal-models-identify-a-c-946fa8ef.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 03:58:07 +0000</pubDate>
+      <itunes:duration>924</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-mediastormbench-cameralog-can-multimodal-models-identify-a-c-946fa8ef.mp3" length="5544288" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>ShowNow: Fine-Grained Speculative Streaming for Responsive World Models</title>
       <description>有一个问题在交互式世界模型领域长期没有被正面解决：模型可以跑到每秒十六帧，画面流畅，但当用户按下一个新的按键时，系统还在忙着处理上一条指令，新动作的视觉反馈要等很长时间才能出现在屏幕上。这就是输入延迟，也叫 input-to-display latency。吞吐量够了，但响应性不够。ShowNow 这篇论文专门攻这个问题。</description>
       <link>https://arxiv.org/abs/2611.34693</link>

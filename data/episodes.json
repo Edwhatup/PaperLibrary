@@ -1,5 +1,65 @@
 [
   {
+    "key": "2611.34703",
+    "date": "2026-11-30",
+    "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+    "abstract": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
+    "notes": "有一个核心矛盾摆在这里：你想训练一个通用AI智能体，让它既能修代码、又能操作终端、又能处理办公自动化任务——但如果你分别训练三个专家模型再合并，整个流程很笨重，而且合并本身就是一门学问。反过来，如果你直接用强化学习在多个任务上联合训练一个统一的策略，又面临一堆工程和算法上的难题。这篇来自中国科学院自动化研究所与华为的论文，提出了一个叫做Maco-RL的框架，专门解决这个\"混合任务强化学习如何规模化\"的问题。",
+    "url": "https://arxiv.org/abs/2611.34703",
+    "upvotes": 8,
+    "audio": "2026-11-30-maco-rl-scaling-agent-capabilities-with-mixed-task-reinforce-2c94e341.mp3",
+    "size": 5536368,
+    "published": "2026-11-30T04:13:44.020086+00:00"
+  },
+  {
+    "key": "2611.36088",
+    "date": "2026-11-30",
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
+    "notes": "当前交互式世界模型面临的核心挑战，是在长时间互动中保持其生成世界的可靠性、一致性和记忆能力。尽管我们看到许多模型在短时间内能生成高质量的视觉内容并响应用户的即时动作，但这些表现并不能证明它们在持续使用下依然稳定。比如，当用户在生成的世界中进行一系列复杂的移动和转向后，场景布局可能会逐渐漂移，物体状态会意外改变，甚至之前操作留下的痕迹在用户返回旧地点时会凭空消失。更严重的是，如果这些生成出的观察结果又被用来指导后续的动作，那么整个互动过程的连贯性就会大打折扣。现有的一些基准测试，比如WBench和WorldRoamBench，已经开始关注多轮控制、场景一致性、物理规律和记忆能力，但它们通常只评估",
+    "url": "https://arxiv.org/abs/2611.36088",
+    "upvotes": 8,
+    "audio": "2026-11-30-longwm-bench-benchmarking-persistent-and-navigable-worlds-ov-473de373.mp3",
+    "size": 6090336,
+    "published": "2026-11-30T04:10:37.601265+00:00"
+  },
+  {
+    "key": "2611.24578",
+    "date": "2026-11-30",
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "abstract": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on the model's own responses. Moreover, the base model fills every role of this recursion with forward passes alone, and its edits, written at different sites, compose in one checkpoint without refitting. Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks. Our code is available at https://github.com/beita6969/BaseRSI.",
+    "notes": "有一类模型改进方法，做到最后你会发现，它把所有的收益都留在了\"架子\"上，而不是模型本身。这就是这篇论文真正想解决的问题。",
+    "url": "https://arxiv.org/abs/2611.24578",
+    "upvotes": 16,
+    "audio": "2026-11-30-basersi-recursive-self-improvement-of-a-base-vision-language-fd013031.mp3",
+    "size": 5538816,
+    "published": "2026-11-30T04:05:33.620743+00:00"
+  },
+  {
+    "key": "2611.29912",
+    "date": "2026-11-30",
+    "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+    "abstract": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agentic navigation system equipped with a structured spatial memory constructed by the agent. The memory consists of an area-segmented occupancy map annotated with agent-maintained, map-grounded memory nodes. This map guides the agent toward unvisited areas and provides executable routes to known locations. For multi-session navigation, we introduce agent-guided relocalization, whereby the agent infers an area prior from current observations and stored memory records to constrain geometric matching and localize the robot within the stored map. Together, these designs enable efficient navigation across session and successive object goals. Experiments show that our method outperforms baselines on single-object, multi-object, and demand-driven navigation benchmarks, with particularly strong gains in path efficiency. Multi-session evaluation demonstrates that the constructed memory can be reused, while deployment on a real quadruped robot further shows the system's applicability. Project Page: https://zju3dv.github.io/SuperNav-1.5/",
+    "notes": "机器人在一个陌生房间里找了半天钥匙，终于找到了，然后下次再进这个房间，它又从零开始找——这就是当前大多数导航系统面临的核心痛点。这篇论文要解决的，正是这个问题：如何让机器人把探索过程中积累的空间知识持久地保存下来，并且在下一次任务、下一个目标、甚至重新启动之后，还能高效地调用这些记忆。",
+    "url": "https://arxiv.org/abs/2611.29912",
+    "upvotes": 17,
+    "audio": "2026-11-30-supernav-1-5-structured-spatial-memory-for-agentic-navigatio-4342d95f.mp3",
+    "size": 5377680,
+    "published": "2026-11-30T04:02:13.220257+00:00"
+  },
+  {
+    "key": "2611.32172",
+    "date": "2026-11-30",
+    "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+    "abstract": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors. Because every candidate curve is strictly defined by a published vendor formula, we derive four controls from one implementation of these formulas: graded negatives, synthetic frames of identical scenes, in-context specification digests, and a training-free formula baseline, which together decouple semantic priors from photometric measurement. Across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve; when the correct option is removed, models almost never abstain, revealing heavy reliance on scene and brand priors. Supplying the vendor specification sharply improves recognition on calibrated charts but hardly helps on natural images without a photometric reference, exposing a gap between reading a specification and measuring pixels.",
+    "notes": "专业后期制作里有一个痛点，长期以来只能靠调色师的经验硬撑：一段拍摄素材的Log曲线信息丢失了，没有元数据，你怎么知道这段视频是用哪条Log曲线拍的？这篇论文就是专门来测量当前多模态大模型能不能解决这个问题的。",
+    "url": "https://arxiv.org/abs/2611.32172",
+    "upvotes": 17,
+    "audio": "2026-11-30-mediastormbench-cameralog-can-multimodal-models-identify-a-c-946fa8ef.mp3",
+    "size": 5544288,
+    "published": "2026-11-30T03:58:07.431041+00:00"
+  },
+  {
     "key": "2611.34693",
     "date": "2026-11-27",
     "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",

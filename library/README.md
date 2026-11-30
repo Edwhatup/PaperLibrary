@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-11-30
+
+- **Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning** · 8★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-maco-rl-scaling-agent-capabilities-with-mixed-task-reinforce-2c94e341.mp3) [arXiv](https://arxiv.org/abs/2611.34703)
+- **LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction** · 8★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-longwm-bench-benchmarking-persistent-and-navigable-worlds-ov-473de373.mp3) [arXiv](https://arxiv.org/abs/2611.36088)
+- **BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization** · 16★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-basersi-recursive-self-improvement-of-a-base-vision-language-fd013031.mp3) [arXiv](https://arxiv.org/abs/2611.24578)
+- **SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems** · 17★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-supernav-1-5-structured-spatial-memory-for-agentic-navigatio-4342d95f.mp3) [arXiv](https://arxiv.org/abs/2611.29912)
+- **MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?** · 17★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-mediastormbench-cameralog-can-multimodal-models-identify-a-c-946fa8ef.mp3) [arXiv](https://arxiv.org/abs/2611.32172)
+
 ## 2026-11-27
 
 - **ShowNow: Fine-Grained Speculative Streaming for Responsive World Models** · 16★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-11-27-shownow-fine-grained-speculative-streaming-for-responsive-wo-45e11c05.mp3) [arXiv](https://arxiv.org/abs/2611.34693)
