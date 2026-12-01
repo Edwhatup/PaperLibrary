@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-01
+
+- **MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?** · 57★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-marrbench-can-multimodal-agents-solve-classic-vision-tasks-2e144965.mp3) [arXiv](https://arxiv.org/abs/2611.38006)
+- **EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory** · 61★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-embodiedexploregym-completing-embodied-tasks-through-explora-5feacf46.mp3) [arXiv](https://arxiv.org/abs/2611.36464)
+- **LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?** · 79★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-looptitan-what-does-parameter-revisit-buy-a-mixture-of-exper-9a464aec.mp3) [arXiv](https://arxiv.org/abs/2611.34821)
+- **Eidetic Code World Model** · 81★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-eidetic-code-world-model-45cbaaa9.mp3) [arXiv](https://arxiv.org/abs/2611.28878)
+- **Native Scalable Memory Models with Transformers** · 132★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-native-scalable-memory-models-with-transformers-bf1c3b65.mp3) [arXiv](https://arxiv.org/abs/2611.37432)
+
 ## 2026-11-30
 
 - **Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning** · 8★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-11-30-maco-rl-scaling-agent-capabilities-with-mixed-task-reinforce-2c94e341.mp3) [arXiv](https://arxiv.org/abs/2611.34703)

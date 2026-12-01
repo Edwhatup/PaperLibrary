@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?</title>
+      <description>当前多模态智能体在视觉任务中扮演的角色越来越重要，它们能够操作图形界面、通过编写代码来理解图像、甚至将网页和图表渲染成程序。但一个核心问题始终悬而未决：这些智能体究竟能否像一个细致的标注员那样，独立地完成经典的计算机视觉任务，例如精确地描绘出图像中的边界、实例或变化？要回答这个问题，我们需要一个能够真正衡量智能体自身感知能力的评估体系，而不是仅仅归因于它所调用的工具。</description>
+      <link>https://arxiv.org/abs/2611.38006</link>
+      <guid isPermaLink="false">2026-12-01-marrbench-can-multimodal-agents-solve-classic-vision-tasks-2e144965.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 11:45:39 +0000</pubDate>
+      <itunes:duration>964</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-marrbench-can-multimodal-agents-solve-classic-vision-tasks-2e144965.mp3" length="5785056" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory</title>
+      <description>多模态大语言模型正在逐渐扮演具身智能体的“大脑”，负责规划任务并调用工具来完成一系列的复杂交互。但我们发现，现有的评估基准往往只侧重于导航、物体操作、问答或者短期记忆等单一能力，或者是在相对孤立的环境中进行。这导致了一个核心痛点：我们很难全面评估这些具身智能体在面对需要跨越室内外连续空间、保持长期任务目标一致性、并整合多种能力来完成专业服务场景下的复杂任务时的表现。</description>
+      <link>https://arxiv.org/abs/2611.36464</link>
+      <guid isPermaLink="false">2026-12-01-embodiedexploregym-completing-embodied-tasks-through-explora-5feacf46.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 11:41:22 +0000</pubDate>
+      <itunes:duration>971</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-embodiedexploregym-completing-embodied-tasks-through-explora-5feacf46.mp3" length="5828544" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?</title>
+      <description>有一个问题在过去几年的大语言模型研究里一直没被认真追问：当人们把"循环专家混合架构"吹得天花乱坠，说它在参数量、计算量、缓存都对齐的情况下还能大幅超越标准架构时，那个性能提升，到底是哪来的？是"参数复用"这个设计本身带来的，还是伴随这个设计一起引入的其他改动带来的？这篇叫做LoopTitan的论文，就是专门来拆穿这件事的。</description>
+      <link>https://arxiv.org/abs/2611.34821</link>
+      <guid isPermaLink="false">2026-12-01-looptitan-what-does-parameter-revisit-buy-a-mixture-of-exper-9a464aec.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 11:36:54 +0000</pubDate>
+      <itunes:duration>665</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-looptitan-what-does-parameter-revisit-buy-a-mixture-of-exper-9a464aec.mp3" length="3992256" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Eidetic Code World Model</title>
+      <description>我们今天来聊一篇关于世界模型（World Model）的最新研究，它着重解决了一个非常实际但又极具挑战性的问题：在生成式视频世界中，我们如何才能记住那些在探索过程中被模型“创造”出来的视觉细节，尤其是在这些区域暂时离开我们的视线之后，当再次返回时，它们还能保持原样吗？</description>
+      <link>https://arxiv.org/abs/2611.28878</link>
+      <guid isPermaLink="false">2026-12-01-eidetic-code-world-model-45cbaaa9.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 11:33:47 +0000</pubDate>
+      <itunes:duration>985</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-eidetic-code-world-model-45cbaaa9.mp3" length="5914656" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Native Scalable Memory Models with Transformers</title>
+      <description>视觉模型在处理视频时面临一个根本性的难题：怎么让模型不只看当前这一帧，而是真正记住过去发生过什么，并且让这段"记忆"参与到当前特征的形成过程里？这篇论文要解决的，正是这个问题——它提出了一个叫做 Memory Transformer、简称 MeT 的新架构，核心思路是把记忆容量从模型的空间宽度和深度里独立出来，让它成为一个可以单独扩展的维度。</description>
+      <link>https://arxiv.org/abs/2611.37432</link>
+      <guid isPermaLink="false">2026-12-01-native-scalable-memory-models-with-transformers-bf1c3b65.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 11:29:33 +0000</pubDate>
+      <itunes:duration>688</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-native-scalable-memory-models-with-transformers-bf1c3b65.mp3" length="4131216" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning</title>
       <description>有一个核心矛盾摆在这里：你想训练一个通用AI智能体，让它既能修代码、又能操作终端、又能处理办公自动化任务——但如果你分别训练三个专家模型再合并，整个流程很笨重，而且合并本身就是一门学问。反过来，如果你直接用强化学习在多个任务上联合训练一个统一的策略，又面临一堆工程和算法上的难题。这篇来自中国科学院自动化研究所与华为的论文，提出了一个叫做Maco-RL的框架，专门解决这个"混合任务强化学习如何规模化"的问题。</description>
       <link>https://arxiv.org/abs/2611.34703</link>
