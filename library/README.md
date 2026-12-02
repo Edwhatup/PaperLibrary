@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-02
+
+- **Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation** · 56★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-sage-interaction-an-omni-interaction-model-with-agentic-task-08f04e34.mp3) [arXiv](https://arxiv.org/abs/2612.02084)
+- **EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback** · 62★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-evalopt-evolving-evaluators-for-open-ended-tasks-with-human--80c544c9.mp3) [arXiv](https://arxiv.org/abs/2612.02431)
+- **EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training** · 85★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-envopt-closed-loop-environment-optimization-for-agent-post-t-da808248.mp3) [arXiv](https://arxiv.org/abs/2611.41901)
+- **Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond** · 116★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-video-models-as-generative-renderers-foundations-interfaces--4abefacf.mp3) [arXiv](https://arxiv.org/abs/2612.02428)
+- **Freehand: The Bitter Lesson Comes to Agent Harnesses** · 135★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-freehand-the-bitter-lesson-comes-to-agent-harnesses-d3f2b5b1.mp3) [arXiv](https://arxiv.org/abs/2612.02442)
+
 ## 2026-12-01
 
 - **MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?** · 57★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-01-marrbench-can-multimodal-agents-solve-classic-vision-tasks-2e144965.mp3) [arXiv](https://arxiv.org/abs/2611.38006)

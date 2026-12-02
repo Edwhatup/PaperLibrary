@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.02084",
+    "date": "2026-12-02",
+    "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+    "abstract": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for denser audio signals and sparser video signals. At inference time, a real-time frontend delegates longer-running tasks to a backend while continuing to interact with the user; the frontend then incorporates returned results into the ongoing conversation. Across full-duplex audio evaluations, Sage-Interaction achieves state-of-the-art performance on FD-Bench V1.5 with an aggregate score of 80.73 and a turn-taking latency of 1.29 seconds. It also achieves strong performance on streaming video understanding, leading open-source video models. On agentic tasks, it achieves state-of-the-art delegation F1 on Daily Delegation, with a time-to-speech latency of 1.02 seconds.",
+    "notes": "真正的难题不是让AI能听、能说、能看视频，而是让它在做这些事的同时，还能悄悄跑一个需要花几十秒甚至更长时间的后台任务，然后在合适的时机把结果自然地插回到正在进行的对话里。这就是Sage-Interaction这篇论文要解决的核心问题。",
+    "url": "https://arxiv.org/abs/2612.02084",
+    "upvotes": 56,
+    "audio": "2026-12-02-sage-interaction-an-omni-interaction-model-with-agentic-task-08f04e34.mp3",
+    "size": 4648752,
+    "published": "2026-12-02T18:20:43.859557+00:00"
+  },
+  {
+    "key": "2612.02431",
+    "date": "2026-12-02",
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "abstract": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. EvalOpt combines disagreement-based preference mining with depth-first evaluator evolution. It maintains a promising improvement direction across revisions until diagnostics support moving on or a rejection or resource limit is reached, while unsuccessful candidates guide further revisions without replacing the best evaluator retained on validation data. Across 19 domains, EvalOpt achieves 69.6% held-out decisive-pair accuracy, outperforming the initial Seed evaluator and GEPA, the strongest baseline, by 8.0 and 5.5 percentage points under matched feedback and search budgets. On four analysis domains, it exceeds fixed-patience continuation by 3.9 points, while preference mining improves over random sampling by 1.8 points in existing-label replay at the same feedback budget. Independent blinded judgments favor EvalOpt-guided over Seed-guided outputs at tie-aware preference rates of 60.8% for critique-guided refinement and 59.1% for reward-guided training.",
+    "notes": "如何让AI自动学会评价开放式任务——这是这篇论文要解决的核心问题。",
+    "url": "https://arxiv.org/abs/2612.02431",
+    "upvotes": 62,
+    "audio": "2026-12-02-evalopt-evolving-evaluators-for-open-ended-tasks-with-human--80c544c9.mp3",
+    "size": 3835440,
+    "published": "2026-12-02T18:16:51.081240+00:00"
+  },
+  {
+    "key": "2611.41901",
+    "date": "2026-12-02",
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "abstract": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce , a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on τ^2-Bench, BFCL-v4, and AppWorld show that  yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
+    "notes": "现在训练一个能用工具的AI智能体，最大的难题不是模型本身，而是训练数据从哪来、怎么来、来了之后有没有用。这篇论文叫EnvOpt，它要解决的核心问题是：能不能让一个数据智能体自动生成可执行的训练环境，并且随着目标模型能力的变化，不断修订这些训练数据，实现真正意义上的闭环递归自我改进。",
+    "url": "https://arxiv.org/abs/2611.41901",
+    "upvotes": 85,
+    "audio": "2026-12-02-envopt-closed-loop-environment-optimization-for-agent-post-t-da808248.mp3",
+    "size": 5254560,
+    "published": "2026-12-02T18:13:59.347358+00:00"
+  },
+  {
+    "key": "2612.02428",
+    "date": "2026-12-02",
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "abstract": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.",
+    "notes": "一个核心问题正在重塑整个视频生成领域：当我们要求一个视频模型生成一段内容时，到底谁来决定画面里会发生什么？是模型自己凭空发明，还是由外部的某个系统告诉它？这篇论文就是围绕这个问题展开的，它提出了一个叫做\"生成式渲染器\"的框架，并系统梳理了视频生成正在经历的一次深刻转型。",
+    "url": "https://arxiv.org/abs/2612.02428",
+    "upvotes": 116,
+    "audio": "2026-12-02-video-models-as-generative-renderers-foundations-interfaces--4abefacf.mp3",
+    "size": 6657696,
+    "published": "2026-12-02T18:09:43.092057+00:00"
+  },
+  {
+    "key": "2612.02442",
+    "date": "2026-12-02",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+    "notes": "现在主流的AI智能体框架都在犯同一个错误：它们替模型做了太多决定。",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "upvotes": 135,
+    "audio": "2026-12-02-freehand-the-bitter-lesson-comes-to-agent-harnesses-d3f2b5b1.mp3",
+    "size": 6626592,
+    "published": "2026-12-02T18:04:35.595758+00:00"
+  },
+  {
     "key": "2611.38006",
     "date": "2026-12-01",
     "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",

@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation</title>
+      <description>真正的难题不是让AI能听、能说、能看视频，而是让它在做这些事的同时，还能悄悄跑一个需要花几十秒甚至更长时间的后台任务，然后在合适的时机把结果自然地插回到正在进行的对话里。这就是Sage-Interaction这篇论文要解决的核心问题。</description>
+      <link>https://arxiv.org/abs/2612.02084</link>
+      <guid isPermaLink="false">2026-12-02-sage-interaction-an-omni-interaction-model-with-agentic-task-08f04e34.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:20:43 +0000</pubDate>
+      <itunes:duration>774</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-sage-interaction-an-omni-interaction-model-with-agentic-task-08f04e34.mp3" length="4648752" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback</title>
+      <description>如何让AI自动学会评价开放式任务——这是这篇论文要解决的核心问题。</description>
+      <link>https://arxiv.org/abs/2612.02431</link>
+      <guid isPermaLink="false">2026-12-02-evalopt-evolving-evaluators-for-open-ended-tasks-with-human--80c544c9.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:16:51 +0000</pubDate>
+      <itunes:duration>639</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-evalopt-evolving-evaluators-for-open-ended-tasks-with-human--80c544c9.mp3" length="3835440" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training</title>
+      <description>现在训练一个能用工具的AI智能体，最大的难题不是模型本身，而是训练数据从哪来、怎么来、来了之后有没有用。这篇论文叫EnvOpt，它要解决的核心问题是：能不能让一个数据智能体自动生成可执行的训练环境，并且随着目标模型能力的变化，不断修订这些训练数据，实现真正意义上的闭环递归自我改进。</description>
+      <link>https://arxiv.org/abs/2611.41901</link>
+      <guid isPermaLink="false">2026-12-02-envopt-closed-loop-environment-optimization-for-agent-post-t-da808248.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:13:59 +0000</pubDate>
+      <itunes:duration>875</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-envopt-closed-loop-environment-optimization-for-agent-post-t-da808248.mp3" length="5254560" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</title>
+      <description>一个核心问题正在重塑整个视频生成领域：当我们要求一个视频模型生成一段内容时，到底谁来决定画面里会发生什么？是模型自己凭空发明，还是由外部的某个系统告诉它？这篇论文就是围绕这个问题展开的，它提出了一个叫做"生成式渲染器"的框架，并系统梳理了视频生成正在经历的一次深刻转型。</description>
+      <link>https://arxiv.org/abs/2612.02428</link>
+      <guid isPermaLink="false">2026-12-02-video-models-as-generative-renderers-foundations-interfaces--4abefacf.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:09:43 +0000</pubDate>
+      <itunes:duration>1109</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-video-models-as-generative-renderers-foundations-interfaces--4abefacf.mp3" length="6657696" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
+      <description>现在主流的AI智能体框架都在犯同一个错误：它们替模型做了太多决定。</description>
+      <link>https://arxiv.org/abs/2612.02442</link>
+      <guid isPermaLink="false">2026-12-02-freehand-the-bitter-lesson-comes-to-agent-harnesses-d3f2b5b1.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:04:35 +0000</pubDate>
+      <itunes:duration>1104</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-freehand-the-bitter-lesson-comes-to-agent-harnesses-d3f2b5b1.mp3" length="6626592" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?</title>
       <description>当前多模态智能体在视觉任务中扮演的角色越来越重要，它们能够操作图形界面、通过编写代码来理解图像、甚至将网页和图表渲染成程序。但一个核心问题始终悬而未决：这些智能体究竟能否像一个细致的标注员那样，独立地完成经典的计算机视觉任务，例如精确地描绘出图像中的边界、实例或变化？要回答这个问题，我们需要一个能够真正衡量智能体自身感知能力的评估体系，而不是仅仅归因于它所调用的工具。</description>
       <link>https://arxiv.org/abs/2611.38006</link>
