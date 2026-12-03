@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-03
+
+- **3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities** · 55★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-03-3agamefactory-gamebench-a-benchmark-for-evaluating-llms-real-45513175.mp3) [arXiv](https://arxiv.org/abs/2612.01413)
+- **Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding** · 59★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-03-seeing-motion-from-the-right-perspective-improving-mllms-wit-231d5640.mp3) [arXiv](https://arxiv.org/abs/2612.04349)
+- **DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models** · 61★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-03-diffusionpond-scalable-and-online-reinforcement-learning-for-7d412342.mp3) [arXiv](https://arxiv.org/abs/2612.03900)
+- **Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model** · 91★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-03-beers-unlocking-pixel-space-generation-in-pretrained-vision--3930b161.mp3) [arXiv](https://arxiv.org/abs/2612.03216)
+- **EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments** · 172★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-03-embodiverse-benchmarking-general-physical-intelligence-for-o-301fc287.mp3) [arXiv](https://arxiv.org/abs/2612.04362)
+
 ## 2026-12-02
 
 - **Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation** · 56★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-02-sage-interaction-an-omni-interaction-model-with-agentic-task-08f04e34.mp3) [arXiv](https://arxiv.org/abs/2612.02084)

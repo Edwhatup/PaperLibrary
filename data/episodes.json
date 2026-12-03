@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.01413",
+    "date": "2026-12-03",
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "abstract": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We construct multiple complex game-production cases that cover a wide range of assets and refinement tests, and evaluate LLM-based agents and state-of-the-art generative models at each stage. Our results show that current systems remain far from reliably producing complete games: reference consistency remains generally weak, while white-box quality varies substantially across models. Moreover, high-quality standalone assets do not guarantee successful integration into a playable game. We hope 3AGameFactory-GameBench provides a foundation for diagnosing bottlenecks and guiding future research on full-cycle game generation.",
+    "notes": "现在AI能生成代码、能写剧情、能建3D场景，那它到底能不能做出一款完整的游戏？这个问题听起来简单，但背后藏着一个非常棘手的评测难题——因为游戏开发不是一个单一任务，它是一条极其漫长的生产流水线，包括原型构建、素材生成、集成调试，每个环节都有独立的能力要求，而现有的评测基准几乎没有一个能覆盖全程。",
+    "url": "https://arxiv.org/abs/2612.01413",
+    "upvotes": 55,
+    "audio": "2026-12-03-3agamefactory-gamebench-a-benchmark-for-evaluating-llms-real-45513175.mp3",
+    "size": 6073632,
+    "published": "2026-12-03T22:18:28.212474+00:00"
+  },
+  {
+    "key": "2612.04349",
+    "date": "2026-12-03",
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "abstract": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improves the performance. This finding motivates Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories for 4D QA. Its grounding module identifies the target and required perspective for trajectory construction, while Trajectory-QA MLLM uses the resulting motion evidence to answer questions. Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models. These gains show that expressing motion directly from the question's perspective helps MLLMs learn to digest 3D trajectory evidence more effectively for 4D QA.",
+    "notes": "多模态大语言模型在理解视频里的三维运动时，面临一个根本性的困境：视频本身是二维的，物体的位移和摄像机的移动混在一起，光看画面根本分不清到底是物体在动、还是摄像机在动，更别说判断物体在三维空间里的真实位移方向和速度了。为了解决这个问题，研究者自然而然想到把三维轨迹信息喂给模型——用点云跟踪或深度估计技术，把视频帧里的物体位置还原到三维坐标系里，记录它每一帧的三维坐标序列，然后把这些数字输入给模型，让它据此回答\"这个物体向左还是向右移动了\"\"摄像机是靠近还是远离了目标\"这类问题。这个思路听起来很直接，但实际效果却令人失望。这篇来自KAIST AI与NAVER Cloud的论文提出的核心问题就是：同",
+    "url": "https://arxiv.org/abs/2612.04349",
+    "upvotes": 59,
+    "audio": "2026-12-03-seeing-motion-from-the-right-perspective-improving-mllms-wit-231d5640.mp3",
+    "size": 4200048,
+    "published": "2026-12-03T22:14:15.481084+00:00"
+  },
+  {
+    "key": "2612.03900",
+    "date": "2026-12-03",
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B to improve Gemini-judged test-set video quality by 20.1% over the four-step initialization and 10.9% over the 50-step base model. Scaling further to 33B MiniMax-H3 for joint audio-video RL at NFE = 6, DiffusionPOND effectively reinforces the Pika initialization and achieves competitive performance among open-source few-step H3 models. Beyond bidirectional generators, DiffusionPOND also directly reinforces autoregressive video models, providing a simple and scalable RL framework across few-step generative paradigms. Project page: https://zhenglin-cheng.com/diffusion_pond",
+    "notes": "现有的扩散模型强化学习方法面临一个根本性的两难困境：要么在多步模型上做强化学习，每次采样都要跑几十步去噪，代价极高；要么先做少步蒸馏再做强化学习，但蒸馏之后再做强化学习会让之前RL赚到的收益大打折扣。这篇论文要解决的，正是这个问题——如何直接在少步生成器上做在线强化学习，同时还不依赖预训练教师模型、不需要可微分奖励、不需要显式的策略似然。",
+    "url": "https://arxiv.org/abs/2612.03900",
+    "upvotes": 61,
+    "audio": "2026-12-03-diffusionpond-scalable-and-online-reinforcement-learning-for-7d412342.mp3",
+    "size": 5717376,
+    "published": "2026-12-03T22:10:57.522808+00:00"
+  },
+  {
+    "key": "2612.03216",
+    "date": "2026-12-03",
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "abstract": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across understanding, generation, and editing. To address the challenges of direct RGB prediction, we introduce a Dimension Bottleneck into the gated detail-residual pathway and append three Transformer blocks in the pixel prediction head. Furthermore, we construct a progressive training paradigm by incorporating Masked Image Reconstruction during pretraining and continuously co-training on instruction-based editing, which mitigates task conflicts, enables a smooth transfer from understanding to generation, and unlocks zero-shot generalization to multi-turn image editing. Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.",
+    "notes": "有一个问题在统一多模态模型领域一直没有被正面解决：我们已经有了能力很强的视觉语言理解模型，能做精细的视觉感知、空间推理、跨模态问答，但当我们想让同一个模型也能生成图像的时候，几乎所有现有的方法都选择了绕道走——要么给它外挂一个独立的扩散模型，要么把视觉编码器拆成两条路，要么引入额外的VAE把像素压缩成隐空间再操作。这篇论文要解决的核心问题就是：能不能直接在预训练好的视觉语言模型上，原封不动地保留它的视觉编码器和语言骨干，让它在像素空间里直接学会生成图像，而且同时不牺牲原来的理解能力？",
+    "url": "https://arxiv.org/abs/2612.03216",
+    "upvotes": 91,
+    "audio": "2026-12-03-beers-unlocking-pixel-space-generation-in-pretrained-vision--3930b161.mp3",
+    "size": 4988880,
+    "published": "2026-12-03T22:07:14.001056+00:00"
+  },
+  {
+    "key": "2612.04362",
+    "date": "2026-12-03",
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+    "notes": "现有的物理AI基准测试存在一个根本性的局限：它们几乎全都集中在少数几类机器人平台上，比如桌面机械臂、移动操作机器人和人形机器人，而且评估时默认机器人在理想的实验室条件下工作。这就导致我们无法真正了解：当一个基础模型遇到它从未见过的机器人形态，或者遇到传感器故障、执行器失效这类真实部署中常见的问题时，它究竟能做什么、又在哪里会失败。EmbodiVerse这篇论文就是为了填补这个空缺而生的。",
+    "url": "https://arxiv.org/abs/2612.04362",
+    "upvotes": 172,
+    "audio": "2026-12-03-embodiverse-benchmarking-general-physical-intelligence-for-o-301fc287.mp3",
+    "size": 5925456,
+    "published": "2026-12-03T22:02:41.758211+00:00"
+  },
+  {
     "key": "2612.02084",
     "date": "2026-12-02",
     "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
