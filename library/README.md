@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-04
+
+- **Agentic Geometric Perception** · 48★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-04-agentic-geometric-perception-e19a11ce.mp3) [arXiv](https://arxiv.org/abs/2612.06322)
+- **Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky** · 71★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-04-seoul-world-model-2-agentic-simulation-of-a-real-city-from-g-fb2b16b1.mp3) [arXiv](https://arxiv.org/abs/2612.05086)
+- **Recurloop Transformer: Superposition Across Depth and Tokens** · 90★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-04-recurloop-transformer-superposition-across-depth-and-tokens-12001d2a.mp3) [arXiv](https://arxiv.org/abs/2612.03907)
+- **PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act** · 91★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-04-puzzlemixescape-let-multimodal-large-language-models-explore-f8db90c3.mp3) [arXiv](https://arxiv.org/abs/2612.00725)
+- **Time to Ground: Can GUI Grounding Match Human Efficiency?** · 128★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-04-time-to-ground-can-gui-grounding-match-human-efficiency-47f1219a.mp3) [arXiv](https://arxiv.org/abs/2611.41659)
+
 ## 2026-12-03
 
 - **3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities** · 55★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-03-3agamefactory-gamebench-a-benchmark-for-evaluating-llms-real-45513175.mp3) [arXiv](https://arxiv.org/abs/2612.01413)

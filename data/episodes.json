@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.06322",
+    "date": "2026-12-04",
+    "title": "Agentic Geometric Perception",
+    "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+    "notes": "有这样一个问题：当一张图片或一段视频送进来的时候，现有的几何感知方法——无论是前向推断的神经网络，还是基于优化的传统方法——都是按照事先设计好的流程走一遍，对每一个输入一视同仁。但真实世界的数据千变万化，有时两张图片几乎没有重叠区域，有时相机运动极其剧烈，有时拍摄的是透明玻璃或被烟雾遮挡的物体。这时候固定的流程就会出错，而且往往不知道自己出错了，更不会主动换一套思路来重新尝试。这篇论文要解决的，正是这个核心矛盾——如何让几何感知系统在遇到棘手输入的时候，能够自主地探索和调整推断过程本身，而不是死守一套预设的程序。",
+    "url": "https://arxiv.org/abs/2612.06322",
+    "upvotes": 48,
+    "audio": "2026-12-04-agentic-geometric-perception-e19a11ce.mp3",
+    "size": 4849776,
+    "published": "2026-12-04T11:44:52.118545+00:00"
+  },
+  {
+    "key": "2612.05086",
+    "date": "2026-12-04",
+    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+    "abstract": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.",
+    "notes": "真实城市的世界模型究竟该怎么模拟一场洪水、一次地震、或者一棵大树倒下压住街道？这是首尔世界模型第二版，也就是SWM2这篇论文想要正面回答的问题。它来自KAIST、NAVER AI Lab和NAVER LABS的联合团队，发表于2026年底。要讲清楚这篇工作，我们得先从它的前身讲起，然后再看它究竟在哪些地方做出了真正的突破。",
+    "url": "https://arxiv.org/abs/2612.05086",
+    "upvotes": 71,
+    "audio": "2026-12-04-seoul-world-model-2-agentic-simulation-of-a-real-city-from-g-fb2b16b1.mp3",
+    "size": 6162480,
+    "published": "2026-12-04T11:41:20.829893+00:00"
+  },
+  {
+    "key": "2612.03907",
+    "date": "2026-12-04",
+    "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+    "abstract": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.",
+    "notes": "在固定参数量的前提下，怎样才能让语言模型的性能不断提升？这是这篇论文真正想回答的问题。过去几年，大模型的进步基本靠三件事同步放大：参数量、训练数据量、计算量。但如果参数量被锁死，高质量数据又已经用完，你还能怎么办？这篇论文提出的答案叫做 Recurloop Transformer，它的核心思路是把计算\"叠加\"在同一批权重上，而不是靠堆更多参数来换能力。",
+    "url": "https://arxiv.org/abs/2612.03907",
+    "upvotes": 90,
+    "audio": "2026-12-04-recurloop-transformer-superposition-across-depth-and-tokens-12001d2a.mp3",
+    "size": 5287392,
+    "published": "2026-12-04T11:37:05.917786+00:00"
+  },
+  {
+    "key": "2612.00725",
+    "date": "2026-12-04",
+    "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "abstract": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.",
+    "notes": "当前主流的多模态大语言模型，在单独给它一道数学题或逻辑题时，准确率能达到97%甚至100%。但是，把完全相同的题目嵌入一个需要自主探索的三维房间里，让模型自己找线索、自己动手操作，准确率立刻跌到54%。这个落差——知道怎么解题，却无法在真实场景里把解题能力付诸行动——正是这篇论文要正面回答的核心问题。",
+    "url": "https://arxiv.org/abs/2612.00725",
+    "upvotes": 91,
+    "audio": "2026-12-04-puzzlemixescape-let-multimodal-large-language-models-explore-f8db90c3.mp3",
+    "size": 5532048,
+    "published": "2026-12-04T11:33:52.776393+00:00"
+  },
+  {
+    "key": "2611.41659",
+    "date": "2026-12-04",
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "abstract": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
+    "notes": "一个GUI智能体在操作电脑时，每完成一个动作都需要先把文字指令映射到屏幕上某个具体位置，这个过程叫做视觉定位，也就是grounding。这件事不是做一次就完的——打开一个文档、点击一个按钮、拖拽一个文件，每个步骤都要重新做一次定位。错误会导致重试，延迟会累积，整体完成时间就这样被一点点拉长。这篇论文要解决的问题就是：现有的GUI定位评测体系，根本没有认真考虑过时间这个维度，更没有把人类专家的完成速度作为参照系来评估智能体是否真正实用。",
+    "url": "https://arxiv.org/abs/2611.41659",
+    "upvotes": 128,
+    "audio": "2026-12-04-time-to-ground-can-gui-grounding-match-human-efficiency-47f1219a.mp3",
+    "size": 6605136,
+    "published": "2026-12-04T11:30:11.917337+00:00"
+  },
+  {
     "key": "2612.01413",
     "date": "2026-12-03",
     "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
