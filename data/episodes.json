@@ -1,5 +1,65 @@
 [
   {
+    "key": "2611.38651",
+    "date": "2026-12-07",
+    "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+    "abstract": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution. Recent post-hoc fine-tuning with simulation-based tracking feedback treats recovery fidelity and executability as separate objectives, although human motion and robot action describe the same underlying aligned movement. We introduce ExecHMR, which jointly models human motion recovery and robot action prediction in a single training stage through inter-frame transition reasoning. ExecHMR uses a shared temporal Transformer with human reconstruction and temporal action branches, learning inter-frame transition dynamics for reliable execution from controller commands recorded in closed-loop simulation. To unify the two branches around this shared movement, bidirectional kinematic alignment matches label-relative residuals in a common kinematic space and alternates teacher roles, enabling mutual guidance while preserving single-pass inference. On test videos from 3DPW, EMDB and RICH, ExecHMR achieves 86.0% execution success, compared with 79.7% for GENMO and 76.3% for FlowHMR, leading all six baselines with the largest gains on fast motions. It also achieves the lowest camera-space errors on 3DPW and EMDB-1 among compared methods, and we demonstrate deployment on a physical humanoid.",
+    "notes": "让一个人形机器人真正\"能动\"起来，比让它\"看起来能动\"要难得多。这正是这篇论文想解决的核心问题。",
+    "url": "https://arxiv.org/abs/2611.38651",
+    "upvotes": 7,
+    "audio": "2026-12-07-exechmr-transition-aware-recovery-of-robot-executable-human--371dde13.mp3",
+    "size": 4514256,
+    "published": "2026-12-07T04:14:52.724684+00:00"
+  },
+  {
+    "key": "2611.38824",
+    "date": "2026-12-07",
+    "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+    "abstract": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separately encoded speech limits joint speech-motion context modeling, while training only on reference motion histories leaves generators unprepared for their own prediction errors. We present InterMo, a streaming framework that generates a target participant's upper-body motion from both participants' speech, supporting monologues and conversations. Speech-motion interleaving places both speech streams and the motion history in a time-aligned causal sequence, where shared self-attention jointly updates their representations at each streaming step and turn-taking cues preserve recent speaking history. Streaming-aligned training directly supervises decoded motion dynamics under mixed reference and predicted histories, with movement regularization against excessive motion and pose drift. On a 1,614 h benchmark curated from five public datasets, InterMo achieves an overall score of 89.4 out of 100 across monologues and conversations, compared with 75.7 for the strongest of six retrained baselines, and most closely follows the ground truth in when to move and remain still during conversation. InterMo also remains stable over long sequences, generating each 80 ms step in 14.6 ms on a single GPU, and runs in real time on two humanoid robots without robot-specific training.",
+    "notes": "人在对话过程中，手势和体态是怎么产生的？更准确地说，当两个人在说话，一个人的身体动作不仅要跟着自己的语音节奏走，还要感知到对方说了什么、现在轮到谁说话、对话当前处于什么状态——这个问题听起来自然，但要让计算机实时地做到这件事，难度极高。这正是这篇论文InterMo试图解决的核心问题。",
+    "url": "https://arxiv.org/abs/2611.38824",
+    "upvotes": 8,
+    "audio": "2026-12-07-intermo-streaming-interactive-co-speech-motion-generation-vi-f92eb8e5.mp3",
+    "size": 5772096,
+    "published": "2026-12-07T04:11:20.205571+00:00"
+  },
+  {
+    "key": "2611.38624",
+    "date": "2026-12-07",
+    "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+    "abstract": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet many motion datasets caption entire clips without marking where each action begins and ends. We present GC-Motion, a streaming text-to-motion framework that learns from annotations of different temporal granularity. Its granularity-aware conditioning uses temporally aligned descriptions to supervise token-level diffusion forcing, while clip- and class-level captions train the same generator through whole-window denoising. A generated motion can still exhibit foot sliding when root displacement and local pose are decoded separately. Our contact-guided decoder uses predicted foot contacts and foot kinematics to adjust the horizontal root displacement before each block is emitted. Experiments show that granularity-aware conditioning reduces heading drift when incorporating additional motion data with mixed annotations. With the generator and latents fixed, contact-guided decoding lowers median stance-ankle speed from 5.08 to 1.44 cm/s. Compared with four streaming baselines, GC-Motion scores higher on text matching, smoothness, and physics while meeting our real-time targets. We further demonstrate real-time onboard generation on a full-size humanoid robot.",
+    "notes": "机器人正在走路，突然接到一条新指令\"向左转\"——它必须在零点几秒内开始响应，而且已经走出去的那些步子永远无法撤回、无法修改。这就是流式文本驱动动作生成要解决的核心问题：在指令一条一条到来、未来完全未知的情况下，实时、连续地生成人体运动。",
+    "url": "https://arxiv.org/abs/2611.38624",
+    "upvotes": 8,
+    "audio": "2026-12-07-gc-motion-streaming-text-to-motion-with-granularity-aware-co-b0cc370c.mp3",
+    "size": 5095296,
+    "published": "2026-12-07T04:07:39.579726+00:00"
+  },
+  {
+    "key": "2612.03822",
+    "date": "2026-12-07",
+    "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+    "abstract": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executable and learnable, we cast it as an inverse problem: given a text description and, optionally, frames sampled from a reference video, recover an effect tree, a closed-vocabulary program that a deterministic executor compiles into a native effect in Unreal Engine, Unity, or Godot. Because the tree is a supervised target, a render-in-the-loop data engine can recombine a small set of tutorial effects into a large corpus of paired trees, videos, and descriptions, on which we fine-tune an open LLM to write trees under a grammar constraint. We further introduce VFX-Bench, a benchmark that judges only the rendered video against per-prompt checklists, so that tree-writing models, coding agents, and retrieval are compared on the same footing. Every output of our model compiled and rendered in UE, and fine-tuning recovers several times more of the elements in held-out effects than the untuned backbone. Frontier agents that write effect trees match their own native agents or even exceed them, in about a quarter of the model time, and deliver every prompt, while our small model still trails such agents by a wide margin.",
+    "notes": "游戏和影视制作里有一类东西，长期以来完全依赖人手工打造——那就是实时视觉特效，英文叫 VFX。一个火球砸地后留下焦土，一个护盾被击中时泛起涟漪，这些效果充斥在每一款 3A 游戏和每一部大片里，但几乎每一个都是美术师一点一点搭出来的。这篇论文要解决的问题就是：能不能让机器来学会生成这类东西，而且生成出来的结果不是一段视频像素，而是可以直接在游戏引擎里跑起来、可以被编辑、可以被调整的真正程序。",
+    "url": "https://arxiv.org/abs/2612.03822",
+    "upvotes": 14,
+    "audio": "2026-12-07-inverse-vfx-recovering-executable-effect-trees-from-text-and-08943f48.mp3",
+    "size": 5103792,
+    "published": "2026-12-07T04:03:58.664044+00:00"
+  },
+  {
+    "key": "2612.07395",
+    "date": "2026-12-07",
+    "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+    "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+    "notes": "大型语言模型现在面临一个非常实际的工程难题：上下文越来越长，动辄几十万甚至上百万个词元，而传统的全量注意力机制计算量随序列长度平方增长，这让训练和推理的成本变得难以承受。稀疏注意力是一个被广泛认可的解决方向——不让每个查询都去关注所有历史词元，而是只挑选其中最重要的一部分。但这里有一个关键的陷阱：理论上减少了浮点运算量，不等于实际速度变快了。这篇来自MiniMax团队的论文，研究的正是这个从\"理论节省\"到\"真实加速\"之间的鸿沟，他们提出的方案叫做MiniMax Sparse Attention 2，简称MSA2。",
+    "url": "https://arxiv.org/abs/2612.07395",
+    "upvotes": 16,
+    "audio": "2026-12-07-minimax-sparse-attention-2-hardware-efficient-long-context-m-049e79f5.mp3",
+    "size": 3675888,
+    "published": "2026-12-07T04:00:09.422368+00:00"
+  },
+  {
     "key": "2612.06322",
     "date": "2026-12-04",
     "title": "Agentic Geometric Perception",

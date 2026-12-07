@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-07
+
+- **ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment** · 7★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-07-exechmr-transition-aware-recovery-of-robot-executable-human--371dde13.mp3) [arXiv](https://arxiv.org/abs/2611.38651)
+- **InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving** · 8★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-07-intermo-streaming-interactive-co-speech-motion-generation-vi-f92eb8e5.mp3) [arXiv](https://arxiv.org/abs/2611.38824)
+- **GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding** · 8★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-07-gc-motion-streaming-text-to-motion-with-granularity-aware-co-b0cc370c.mp3) [arXiv](https://arxiv.org/abs/2611.38624)
+- **Inverse VFX: Recovering Executable Effect Trees from Text and Video** · 14★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-07-inverse-vfx-recovering-executable-effect-trees-from-text-and-08943f48.mp3) [arXiv](https://arxiv.org/abs/2612.03822)
+- **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale** · 16★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-07-minimax-sparse-attention-2-hardware-efficient-long-context-m-049e79f5.mp3) [arXiv](https://arxiv.org/abs/2612.07395)
+
 ## 2026-12-04
 
 - **Agentic Geometric Perception** · 48★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-04-agentic-geometric-perception-e19a11ce.mp3) [arXiv](https://arxiv.org/abs/2612.06322)
