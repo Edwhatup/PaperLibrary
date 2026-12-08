@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-08
+
+- **UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes** · 25★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-unigaussiangpt-unified-autoregressive-understanding-and-gene-cc57cbf3.mp3) [arXiv](https://arxiv.org/abs/2612.07585)
+- **ManyUp: Multi-View Any Feature Upsampling** · 25★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-manyup-multi-view-any-feature-upsampling-b6920401.mp3) [arXiv](https://arxiv.org/abs/2612.10935)
+- **Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots** · 56★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-levels-of-embodied-intelligence-a-vision-and-roadmap-toward--7ed4307d.mp3) [arXiv](https://arxiv.org/abs/2612.05701)
+- **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds** · 76★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-seoul-drive-model-turning-real-world-streets-into-programmab-8903fe19.mp3) [arXiv](https://arxiv.org/abs/2612.11222)
+- **Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming** · 120★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-vidu-s3-real-time-interaction-editing-and-code-driven-gaming-03bc4331.mp3) [arXiv](https://arxiv.org/abs/2612.05429)
+
 ## 2026-12-07
 
 - **ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment** · 7★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-07-exechmr-transition-aware-recovery-of-robot-executable-human--371dde13.mp3) [arXiv](https://arxiv.org/abs/2611.38651)

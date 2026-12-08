@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes</title>
+      <description>三维场景生成领域长期存在一个根本性的矛盾：生成出来的场景，你能看见它，却不知道它是什么；你能渲染它，却无法拆开它编辑里面的每一件家具。这篇论文要解决的，正是这个问题——如何让一个自回归的三维高斯场景生成模型，在生成场景的同时就理解场景里有什么，并且保证每一个物体都是完整的、可以单独拿出来操作的。</description>
+      <link>https://arxiv.org/abs/2612.07585</link>
+      <guid isPermaLink="false">2026-12-08-unigaussiangpt-unified-autoregressive-understanding-and-gene-cc57cbf3.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:17:19 +0000</pubDate>
+      <itunes:duration>658</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-unigaussiangpt-unified-autoregressive-understanding-and-gene-cc57cbf3.mp3" length="3953520" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>ManyUp: Multi-View Any Feature Upsampling</title>
+      <description>把预训练好的二维视觉模型的特征，提升到三维场景里去用——这个想法听起来很自然，但实际操作中会碰到两个卡脖子的问题。第一，这些视觉模型输出的特征图分辨率太粗，每个特征块可能覆盖十几个像素甚至更大的区域，放到精细的三维点云上，同一个特征块里的不同物体、不同边界就全糊在一起了。第二，视觉模型是逐张图片独立处理的，对同一个三维表面，从不同角度拍出来的图，提取到的特征往往不一致，拼到一起之后会互相打架，产生噪声。这篇来自韩国科学技术院KAIST AI实验室的论文，提出了一个叫做ManyUp的框架，核心主张是：这两个问题不能分开解决，必须同时处理，而且已经有一个现成的桥梁可以把它们串联起来，那就是三维点图</description>
+      <link>https://arxiv.org/abs/2612.10935</link>
+      <guid isPermaLink="false">2026-12-08-manyup-multi-view-any-feature-upsampling-b6920401.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:14:45 +0000</pubDate>
+      <itunes:duration>688</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-manyup-multi-view-any-feature-upsampling-b6920401.mp3" length="4130928" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots</title>
+      <description>机器人到底算不算真的会学习？这个问题听起来简单，但在学术界和工业界其实没有一个统一的标准。一个机器人能完成复杂任务，不代表它从工作经历中学到了什么；而一个机器人展示出"学习"的迹象，也不代表那个进步是靠它自己积累来的，还是靠背后的人类工程师不断输血。正是为了厘清这个核心混乱，这篇论文提出了一套叫做"具身智能等级"的框架，英文缩写是LoEI，全称Levels of Embodied Intelligence，把已部署的机器人系统从最基础的程序控制一路划分到能改进自身学习过程的顶层，共六个等级。</description>
+      <link>https://arxiv.org/abs/2612.05701</link>
+      <guid isPermaLink="false">2026-12-08-levels-of-embodied-intelligence-a-vision-and-roadmap-toward--7ed4307d.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:12:08 +0000</pubDate>
+      <itunes:duration>686</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-levels-of-embodied-intelligence-a-vision-and-roadmap-toward--7ed4307d.mp3" length="4121136" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</title>
+      <description>现有的驾驶世界模型有一个根本性的缺陷：它们只能还原一座城市的外观，却无法模拟这座城市的交通行为。这个问题听起来像是一个细节，但实际上是致命的。信号灯的变化节奏、早晚高峰的车流密度、司机在紧急车辆逼近时的让行反应——这些东西在静态街景图片里根本不存在。你把首尔或者任何一座城市的街道图片喂给现有的模型，它能生成一段看起来很像真实街道的视频，但那段视频里的交通是凭空编造的，不遵循任何真实的信号周期，也不遵循任何测量到的流量数据。Seoul Drive Model 这篇论文就是要正面解决这个问题：怎么让一个驾驶世界模型不仅接地于城市的外观，还接地于城市的交通。</description>
+      <link>https://arxiv.org/abs/2612.11222</link>
+      <guid isPermaLink="false">2026-12-08-seoul-drive-model-turning-real-world-streets-into-programmab-8903fe19.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:09:06 +0000</pubDate>
+      <itunes:duration>1011</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-seoul-drive-model-turning-real-world-streets-into-programmab-8903fe19.mp3" length="6071616" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</title>
+      <description>有一类视频生成系统，你输入一段提示词，然后等几分钟，拿到一段固定的视频，这个过程就结束了。Vidu S3这篇论文想解决的，恰恰是这个范式根本无法触及的需求——当视频内容必须对你的行为实时响应时，离线生成就彻底失效了。面对面聊天、直播、游戏、跟虚拟角色互动，这些场景要求内容在你发出指令的瞬间就开始变化，而不是让你等上一分钟再看结果。这篇论文由清华大学和生数科技联合完成，他们构建了一套叫Vidu S3的模型家族，包含三个子系统：一个实时可交互的虚拟角色生成器S3-Avatar、一个流式视频编辑器S3-Editing、以及一个用自然语言描述就能生成可玩游戏世界的S3-Game。三个系统共用一个超大规</description>
+      <link>https://arxiv.org/abs/2612.05429</link>
+      <guid isPermaLink="false">2026-12-08-vidu-s3-real-time-interaction-editing-and-code-driven-gaming-03bc4331.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:04:54 +0000</pubDate>
+      <itunes:duration>899</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-vidu-s3-real-time-interaction-editing-and-code-driven-gaming-03bc4331.mp3" length="5398560" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment</title>
       <description>让一个人形机器人真正"能动"起来，比让它"看起来能动"要难得多。这正是这篇论文想解决的核心问题。</description>
       <link>https://arxiv.org/abs/2611.38651</link>
