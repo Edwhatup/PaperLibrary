@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.13005",
+    "date": "2026-12-09",
+    "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "abstract": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then a textured mesh within occupied voxels, and assembles the chunks into a complete mesh. Its main component, Masked Voxel Completion, trains the generative model to recover masked voxel tokens from the unmasked ones, so it learns to complete unobserved regions behind tall buildings. A geometry-anchored shortcut feeds the noisy latent and the observed geometry of every token to the decoder. Geo-Semantic Conditioning provides each chunk of a fixed metric size with a point cloud and image features aggregated from the input views. We train on real aerial images paired with city meshes, supplemented with synthetic data from public city models. On three cities unseen during training, MetroMesh reduces the Chamfer distance by 26-66% over the best baseline per city in the extremely sparse setting, and its distilled variant runs 1.2-2.0x faster than 2DGS.",
+    "notes": "从航拍图像重建真实城市的三维网格，是自动驾驶、城市规划、灾害响应和数字孪生这些应用的共同基础。这个问题听起来直接，但一旦遇到图像数量稀少的情况，现有方法就会集体失效，而这恰恰是实际场景里最常见的困境。这篇论文要解决的，就是如何在输入图像极度稀疏的条件下，仍然生成几何准确、纹理完整的城市级三维网格。",
+    "url": "https://arxiv.org/abs/2612.13005",
+    "upvotes": 26,
+    "audio": "2026-12-09-metromesh-city-mesh-generation-from-sparse-aerial-views-via--4388a3aa.mp3",
+    "size": 3783888,
+    "published": "2026-12-09T07:42:22.724408+00:00"
+  },
+  {
+    "key": "2612.12838",
+    "date": "2026-12-09",
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "abstract": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
+    "notes": "当前最强的AI智能体系统，在一个标准化的科研改进任务上，平均只能拿到48.7分——满分是100分。这个数字意味着什么？意味着即便是GPT-6.2 Astra这样的顶级系统，在面对真实科研问题的时候，距离上限还有超过一半的距离。这篇论文要解决的核心问题，就是怎么科学地测量这件事：一个AI智能体，能不能真正改进一个已有的科研方法，而且这种改进要在它从没见过的数据上依然成立。",
+    "url": "https://arxiv.org/abs/2612.12838",
+    "upvotes": 27,
+    "audio": "2026-12-09-rsi-exam-1-0-benchmarking-recursive-self-improvement-through-07022b8d.mp3",
+    "size": 4839840,
+    "published": "2026-12-09T07:40:07.678644+00:00"
+  },
+  {
+    "key": "2612.11712",
+    "date": "2026-12-09",
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+    "notes": "有这样一个问题：你想从一张图片直接生成一个可以编辑的三维形状，不是那种不透明的网格文件，而是一段结构清晰、参数可调的程序代码。这个问题听起来简单，但实际上困难重重。这篇论文叫做\"Code Any Shape\"，它要解决的核心痛点，就是如何让视觉语言模型在看到一张图片之后，一次性、高效地输出一段能精确重建该三维物体的可执行程序。",
+    "url": "https://arxiv.org/abs/2612.11712",
+    "upvotes": 37,
+    "audio": "2026-12-09-code-any-shape-feedforward-3d-program-generation-from-a-sing-3ebfc694.mp3",
+    "size": 5855760,
+    "published": "2026-12-09T07:37:26.829460+00:00"
+  },
+  {
+    "key": "2612.09708",
+    "date": "2026-12-09",
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+    "abstract": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks. It is competitive with GLM-5.2 on held-out out-of-distribution benchmarks such as ALE and OfficeQA-Pro V2. AI4AI infrastructure optimization and quantization-aware post-training further deliver 3.23x faster training and 3.16x faster MXFP4 inference. Seven findings highlight three lessons about the gains and limits of benchmaxxing. First, rollout-time skills improve both teacher distillation and self-distillation without being required at inference. Second, training on complementary tasks can improve performance on targeted benchmarks and transfer to tasks that require similar capabilities. Third, higher benchmark scores can come at the expense of user experience with longer reasoning, redundant tool calls, and failures to deliver before the context window runs out. We release the model weights, training data, environments, and infrastructure code to support further research on post-training.",
+    "notes": "有一类问题困扰着所有做AI后训练的研究者：当你用公开基准测试来指导模型训练，刷上去的分数，到底有多少是真实能力的提升，又有多少只是针对那套评估体系的局部优化？这篇论文就是专门来回答这个问题的。",
+    "url": "https://arxiv.org/abs/2612.09708",
+    "upvotes": 37,
+    "audio": "2026-12-09-zgcm-1-5-27b-a-fully-open-study-of-the-gains-and-limits-of-b-53ee4993.mp3",
+    "size": 5488992,
+    "published": "2026-12-09T07:34:03.222995+00:00"
+  },
+  {
+    "key": "2612.12517",
+    "date": "2026-12-09",
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "abstract": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3, and speaks 4.4 s earlier than thinking first. The released 29B system scores 97.1% judged on the audio it actually speaks, above every OpenAI realtime model on the public leaderboard. We also describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons. Weights, code and evaluation scripts are released (Apache-2.0).",
+    "notes": "有一类问题，大语言模型在推理时能答对，但要求它边说边想却容易说错。这就是这篇论文真正想解决的痛点。",
+    "url": "https://arxiv.org/abs/2612.12517",
+    "upvotes": 42,
+    "audio": "2026-12-09-speak-early-commit-late-an-anchor-producer-architecture-for--b8b9d34b.mp3",
+    "size": 5156208,
+    "published": "2026-12-09T07:30:34.742008+00:00"
+  },
+  {
     "key": "2612.07585",
     "date": "2026-12-08",
     "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",

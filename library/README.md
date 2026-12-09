@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-09
+
+- **MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion** · 26★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-09-metromesh-city-mesh-generation-from-sparse-aerial-views-via--4388a3aa.mp3) [arXiv](https://arxiv.org/abs/2612.13005)
+- **RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research** · 27★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-09-rsi-exam-1-0-benchmarking-recursive-self-improvement-through-07022b8d.mp3) [arXiv](https://arxiv.org/abs/2612.12838)
+- **Code Any Shape: Feedforward 3D Program Generation from a Single Image** · 37★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-09-code-any-shape-feedforward-3d-program-generation-from-a-sing-3ebfc694.mp3) [arXiv](https://arxiv.org/abs/2612.11712)
+- **ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training** · 37★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-09-zgcm-1-5-27b-a-fully-open-study-of-the-gains-and-limits-of-b-53ee4993.mp3) [arXiv](https://arxiv.org/abs/2612.09708)
+- **Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model** · 42★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-09-speak-early-commit-late-an-anchor-producer-architecture-for--b8b9d34b.mp3) [arXiv](https://arxiv.org/abs/2612.12517)
+
 ## 2026-12-08
 
 - **UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes** · 25★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-08-unigaussiangpt-unified-autoregressive-understanding-and-gene-cc57cbf3.mp3) [arXiv](https://arxiv.org/abs/2612.07585)
