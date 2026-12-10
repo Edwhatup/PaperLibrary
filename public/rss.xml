@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>OpticsLab: Can LLM Agents Run Laboratory Experiments?</title>
+      <description>大型语言模型能不能真正在实验室里做实验？不是回答关于实验的选择题，不是推导实验背后的物理公式，而是像一个真实的实验物理学家那样，亲手操作仪器，处理噪声信号，在有限的时间预算内得出一个带误差棒的测量结果——这个问题，才是这篇论文真正想回答的。</description>
+      <link>https://arxiv.org/abs/2612.13082</link>
+      <guid isPermaLink="false">2026-12-10-opticslab-can-llm-agents-run-laboratory-experiments-9e138ea1.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 11:21:31 +0000</pubDate>
+      <itunes:duration>1007</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-opticslab-can-llm-agents-run-laboratory-experiments-9e138ea1.mp3" length="6047280" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales</title>
+      <description>嵌入模型这个领域，有一个一直没被彻底解决的核心矛盾：你想让一个模型同时处理文本、图片、音频、视频，还想让它在推理阶段能灵活选择向量维度，还想让它在各种下游任务上都表现出色，但这三件事放在一起，工程难度和训练难度都会成倍上升。大多数工作要么只覆盖两三种模态，要么在某一维度上妥协。这篇来自微信团队的论文，WeMM-Embedding-Omni，就是在正面硬刚这个问题，它想做的事情是：一个模型，覆盖所有主流模态，支持弹性维度，还要在当前公开的各类基准上达到前沿水平。</description>
+      <link>https://arxiv.org/abs/2612.15097</link>
+      <guid isPermaLink="false">2026-12-10-wemm-embedding-omni-pushing-the-embedding-frontier-across-mo-30028032.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 11:17:54 +0000</pubDate>
+      <itunes:duration>998</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-wemm-embedding-omni-pushing-the-embedding-frontier-across-mo-30028032.mp3" length="5988528" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Coding2Anything</title>
+      <description>一个数学家需要的不只是一段文字解释，而是一个能让证明检查器逐行验证的形式化证明。一个工程师需要的不只是一份设计描述，而是能在CAD软件里直接修改参数、重新生成零件的可执行脚本。一个研究者需要的不只是一段模拟结果的总结，而是能重新运行、调整参数、观察行为变化的完整仿真程序。这篇题为Coding2Anything的综述论文，核心就是在追问一个问题：当我们让AI智能体不只是输出文字、而是去写程序、运行程序、根据运行结果修改程序，到底能解锁哪些原本做不到的事情？</description>
+      <link>https://arxiv.org/abs/2612.11844</link>
+      <guid isPermaLink="false">2026-12-10-coding2anything-5e08cf4d.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 11:14:33 +0000</pubDate>
+      <itunes:duration>1084</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-coding2anything-5e08cf4d.mp3" length="6506496" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>CausalViT: A Native Causal Vision Encoder at Million-Token Scale</title>
+      <description>当前视觉编码领域面临一个根本性的矛盾：要处理长达一小时的视频，或者应对多轮多模态智能体任务时，模型需要连续处理数以百万计的视觉词元，而现有的视觉编码器要么只能逐帧独立处理，完全忽略帧间的时序动态，把所有跨帧推理的负担都甩给下游语言模型；要么就采用全局的时空注意力机制，代价是计算和内存都随视频长度呈平方级增长，根本无法扩展到百万词元规模。这篇来自快手KlingAI研究团队的论文提出了CausalViT，一个原生因果视觉编码器，试图在恒定历史内存的约束下，把这个规模扩展到百万级视觉词元，同时还不损失精细的空间语义信息。</description>
+      <link>https://arxiv.org/abs/2612.11463</link>
+      <guid isPermaLink="false">2026-12-10-causalvit-a-native-causal-vision-encoder-at-million-token-sc-1e0ede30.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 11:10:19 +0000</pubDate>
+      <itunes:duration>1014</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-causalvit-a-native-causal-vision-encoder-at-million-token-sc-1e0ede30.mp3" length="6084576" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?</title>
+      <description>人脸里藏着的不只是表情——这篇论文要解决的问题，是视觉语言模型能不能从人脸视频中读出心率、呼吸率这类生理信号，以及当它读不出来的时候，信号究竟是在哪一步丢失的。</description>
+      <link>https://arxiv.org/abs/2612.13820</link>
+      <guid isPermaLink="false">2026-12-10-psyphys-bench-can-vision-language-models-perceive-psychologi-84f53baf.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 11:06:18 +0000</pubDate>
+      <itunes:duration>1046</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-psyphys-bench-can-vision-language-models-perceive-psychologi-84f53baf.mp3" length="6279984" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion</title>
       <description>从航拍图像重建真实城市的三维网格，是自动驾驶、城市规划、灾害响应和数字孪生这些应用的共同基础。这个问题听起来直接，但一旦遇到图像数量稀少的情况，现有方法就会集体失效，而这恰恰是实际场景里最常见的困境。这篇论文要解决的，就是如何在输入图像极度稀疏的条件下，仍然生成几何准确、纹理完整的城市级三维网格。</description>
       <link>https://arxiv.org/abs/2612.13005</link>

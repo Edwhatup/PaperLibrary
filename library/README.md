@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-10
+
+- **OpticsLab: Can LLM Agents Run Laboratory Experiments?** · 40★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-opticslab-can-llm-agents-run-laboratory-experiments-9e138ea1.mp3) [arXiv](https://arxiv.org/abs/2612.13082)
+- **WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales** · 43★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-wemm-embedding-omni-pushing-the-embedding-frontier-across-mo-30028032.mp3) [arXiv](https://arxiv.org/abs/2612.15097)
+- **Coding2Anything** · 62★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-coding2anything-5e08cf4d.mp3) [arXiv](https://arxiv.org/abs/2612.11844)
+- **CausalViT: A Native Causal Vision Encoder at Million-Token Scale** · 62★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-causalvit-a-native-causal-vision-encoder-at-million-token-sc-1e0ede30.mp3) [arXiv](https://arxiv.org/abs/2612.11463)
+- **PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?** · 109★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-psyphys-bench-can-vision-language-models-perceive-psychologi-84f53baf.mp3) [arXiv](https://arxiv.org/abs/2612.13820)
+
 ## 2026-12-09
 
 - **MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion** · 26★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-09-metromesh-city-mesh-generation-from-sparse-aerial-views-via--4388a3aa.mp3) [arXiv](https://arxiv.org/abs/2612.13005)
