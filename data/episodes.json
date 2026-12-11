@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.15631",
+    "date": "2026-12-11",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+    "notes": "多模态AI系统一直在面对一个根本性的困境：视觉、语言和音频这三种信号，在表示层面上天然是不对齐的。语言有词和短语级别的显式语义，你看到\"苹果\"这两个字，它直接对应一个概念。但像素图像只是一个数字网格，音频波形只是声压随时间变化的记录，它们本身没有任何显式的语义单元。于是现有的多模态系统不得不花大量计算资源去学习跨模态对齐，把图像压进一个潜空间，把音频也压进另一个潜空间，然后再想办法把这些潜空间和语言对齐。这个对齐过程是整个多模态训练最昂贵、最不透明的部分。Qwen-SVG这篇论文要解决的，正是这个核心矛盾。",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "upvotes": 33,
+    "audio": "2026-12-11-qwen-svg-unified-vision-language-audio-generation-via-pure-c-620b45e9.mp3",
+    "size": 5001696,
+    "published": "2026-12-11T12:11:31.649037+00:00"
+  },
+  {
+    "key": "2612.17172",
+    "date": "2026-12-11",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+    "notes": "让机器人在真实世界里实时、零样本地完成各种任务，这件事为什么这么难？答案的核心在于一个看似简单的矛盾：你要让机器人泛化到它没见过的场景、没见过的机械臂，就必须给它足够强的推理能力；但推理越深，每一步花的时间越长，根本来不及做实时控制。这篇论文要解决的，就是这个矛盾。",
+    "url": "https://arxiv.org/abs/2612.17172",
+    "upvotes": 43,
+    "audio": "2026-12-11-pyrua-coder-1-0-towards-a-real-time-open-world-robot-use-age-953a9791.mp3",
+    "size": 5620608,
+    "published": "2026-12-11T12:08:35.057662+00:00"
+  },
+  {
+    "key": "2612.17181",
+    "date": "2026-12-11",
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+    "notes": "三维世界一直有一个根本性的矛盾：我们能生成越来越逼真的三维内容，但这些内容往往是\"好看不好用\"的——它们是静态的像素堆砌，没有办法被工程师修改参数，没有办法被物理引擎驱动，也没有办法被机器人操控。这篇综述论文要解决的正是这个痛点：如何把三维世界的表示从\"视觉像素\"转向\"可执行程序\"，让代码成为统一的三维建模语言。",
+    "url": "https://arxiv.org/abs/2612.17181",
+    "upvotes": 71,
+    "audio": "2026-12-11-3d-coding-foundations-representations-methods-benchmarks-and-77cff573.mp3",
+    "size": 7272288,
+    "published": "2026-12-11T12:05:02.179084+00:00"
+  },
+  {
+    "key": "2612.14777",
+    "date": "2026-12-11",
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "abstract": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
+    "notes": "生成式视频渲染有一个非常具体的痛点：当摄像机在场景中移动、或者场景里有物体在运动时，同一个物体在不同帧之间的外观会飘移、会不一致。椅子是绿色的，转个角度回来可能变成棕色。床上的白色枕头，镜头拉远再推进，细节可能已经面目全非。这个问题在传统3D渲染里不存在，因为每个像素的颜色是从确定性的几何模型算出来的；但在生成式视频渲染里，视频生成模型负责\"想象\"最终的视觉效果，而它并不天然地知道某一帧里的某个像素和另一帧里的某个像素属于同一个物体。这篇论文\"Object Anchor\"就是专门针对这个问题提出来的，它给每个物体安一个固定的空间锚点，让视频生成模型在做注意力计算的时候，能够清楚地知道\"这个to",
+    "url": "https://arxiv.org/abs/2612.14777",
+    "upvotes": 77,
+    "audio": "2026-12-11-object-anchor-scaling-instance-centric-generative-video-rend-2f9216b6.mp3",
+    "size": 5645232,
+    "published": "2026-12-11T12:00:29.566000+00:00"
+  },
+  {
+    "key": "2612.17246",
+    "date": "2026-12-11",
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+    "notes": "大型基础模型里有一种现象长期被忽视：模型已经学会了某件事，但在你问它的时候，它偏偏答不出来。换一种问法，它又答对了。这就引出了一个核心问题——模型\"知道\"某件事，到底意味着什么？这篇综述论文系统地回答了这个问题，它把这种现象称为\"潜在知识\"，并从定义、发现、利用、转移，一直讲到评估，构建了一个完整的分析框架。",
+    "url": "https://arxiv.org/abs/2612.17246",
+    "upvotes": 78,
+    "audio": "2026-12-11-understanding-and-harnessing-latent-knowledge-in-large-found-2adc5b49.mp3",
+    "size": 6499296,
+    "published": "2026-12-11T11:57:05.179886+00:00"
+  },
+  {
     "key": "2612.13082",
     "date": "2026-12-10",
     "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",

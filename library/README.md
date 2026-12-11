@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-11
+
+- **Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation** · 33★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-qwen-svg-unified-vision-language-audio-generation-via-pure-c-620b45e9.mp3) [arXiv](https://arxiv.org/abs/2612.15631)
+- **PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent** · 43★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-pyrua-coder-1-0-towards-a-real-time-open-world-robot-use-age-953a9791.mp3) [arXiv](https://arxiv.org/abs/2612.17172)
+- **3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications** · 71★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-3d-coding-foundations-representations-methods-benchmarks-and-77cff573.mp3) [arXiv](https://arxiv.org/abs/2612.17181)
+- **Object Anchor:Scaling Instance-Centric Generative Video Rendering** · 77★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-object-anchor-scaling-instance-centric-generative-video-rend-2f9216b6.mp3) [arXiv](https://arxiv.org/abs/2612.14777)
+- **Understanding and Harnessing Latent Knowledge in Large Foundation Models** · 78★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-understanding-and-harnessing-latent-knowledge-in-large-found-2adc5b49.mp3) [arXiv](https://arxiv.org/abs/2612.17246)
+
 ## 2026-12-10
 
 - **OpticsLab: Can LLM Agents Run Laboratory Experiments?** · 40★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-10-opticslab-can-llm-agents-run-laboratory-experiments-9e138ea1.mp3) [arXiv](https://arxiv.org/abs/2612.13082)

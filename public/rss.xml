@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
+      <description>多模态AI系统一直在面对一个根本性的困境：视觉、语言和音频这三种信号，在表示层面上天然是不对齐的。语言有词和短语级别的显式语义，你看到"苹果"这两个字，它直接对应一个概念。但像素图像只是一个数字网格，音频波形只是声压随时间变化的记录，它们本身没有任何显式的语义单元。于是现有的多模态系统不得不花大量计算资源去学习跨模态对齐，把图像压进一个潜空间，把音频也压进另一个潜空间，然后再想办法把这些潜空间和语言对齐。这个对齐过程是整个多模态训练最昂贵、最不透明的部分。Qwen-SVG这篇论文要解决的，正是这个核心矛盾。</description>
+      <link>https://arxiv.org/abs/2612.15631</link>
+      <guid isPermaLink="false">2026-12-11-qwen-svg-unified-vision-language-audio-generation-via-pure-c-620b45e9.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 12:11:31 +0000</pubDate>
+      <itunes:duration>833</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-qwen-svg-unified-vision-language-audio-generation-via-pure-c-620b45e9.mp3" length="5001696" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</title>
+      <description>让机器人在真实世界里实时、零样本地完成各种任务，这件事为什么这么难？答案的核心在于一个看似简单的矛盾：你要让机器人泛化到它没见过的场景、没见过的机械臂，就必须给它足够强的推理能力；但推理越深，每一步花的时间越长，根本来不及做实时控制。这篇论文要解决的，就是这个矛盾。</description>
+      <link>https://arxiv.org/abs/2612.17172</link>
+      <guid isPermaLink="false">2026-12-11-pyrua-coder-1-0-towards-a-real-time-open-world-robot-use-age-953a9791.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 12:08:35 +0000</pubDate>
+      <itunes:duration>936</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-pyrua-coder-1-0-towards-a-real-time-open-world-robot-use-age-953a9791.mp3" length="5620608" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</title>
+      <description>三维世界一直有一个根本性的矛盾：我们能生成越来越逼真的三维内容，但这些内容往往是"好看不好用"的——它们是静态的像素堆砌，没有办法被工程师修改参数，没有办法被物理引擎驱动，也没有办法被机器人操控。这篇综述论文要解决的正是这个痛点：如何把三维世界的表示从"视觉像素"转向"可执行程序"，让代码成为统一的三维建模语言。</description>
+      <link>https://arxiv.org/abs/2612.17181</link>
+      <guid isPermaLink="false">2026-12-11-3d-coding-foundations-representations-methods-benchmarks-and-77cff573.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 12:05:02 +0000</pubDate>
+      <itunes:duration>1212</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-3d-coding-foundations-representations-methods-benchmarks-and-77cff573.mp3" length="7272288" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Object Anchor:Scaling Instance-Centric Generative Video Rendering</title>
+      <description>生成式视频渲染有一个非常具体的痛点：当摄像机在场景中移动、或者场景里有物体在运动时，同一个物体在不同帧之间的外观会飘移、会不一致。椅子是绿色的，转个角度回来可能变成棕色。床上的白色枕头，镜头拉远再推进，细节可能已经面目全非。这个问题在传统3D渲染里不存在，因为每个像素的颜色是从确定性的几何模型算出来的；但在生成式视频渲染里，视频生成模型负责"想象"最终的视觉效果，而它并不天然地知道某一帧里的某个像素和另一帧里的某个像素属于同一个物体。这篇论文"Object Anchor"就是专门针对这个问题提出来的，它给每个物体安一个固定的空间锚点，让视频生成模型在做注意力计算的时候，能够清楚地知道"这个to</description>
+      <link>https://arxiv.org/abs/2612.14777</link>
+      <guid isPermaLink="false">2026-12-11-object-anchor-scaling-instance-centric-generative-video-rend-2f9216b6.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:29 +0000</pubDate>
+      <itunes:duration>940</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-object-anchor-scaling-instance-centric-generative-video-rend-2f9216b6.mp3" length="5645232" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Understanding and Harnessing Latent Knowledge in Large Foundation Models</title>
+      <description>大型基础模型里有一种现象长期被忽视：模型已经学会了某件事，但在你问它的时候，它偏偏答不出来。换一种问法，它又答对了。这就引出了一个核心问题——模型"知道"某件事，到底意味着什么？这篇综述论文系统地回答了这个问题，它把这种现象称为"潜在知识"，并从定义、发现、利用、转移，一直讲到评估，构建了一个完整的分析框架。</description>
+      <link>https://arxiv.org/abs/2612.17246</link>
+      <guid isPermaLink="false">2026-12-11-understanding-and-harnessing-latent-knowledge-in-large-found-2adc5b49.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 11:57:05 +0000</pubDate>
+      <itunes:duration>1083</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-understanding-and-harnessing-latent-knowledge-in-large-found-2adc5b49.mp3" length="6499296" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>OpticsLab: Can LLM Agents Run Laboratory Experiments?</title>
       <description>大型语言模型能不能真正在实验室里做实验？不是回答关于实验的选择题，不是推导实验背后的物理公式，而是像一个真实的实验物理学家那样，亲手操作仪器，处理噪声信号，在有限的时间预算内得出一个带误差棒的测量结果——这个问题，才是这篇论文真正想回答的。</description>
       <link>https://arxiv.org/abs/2612.13082</link>
