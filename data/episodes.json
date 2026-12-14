@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.18985",
+    "date": "2026-12-14",
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "abstract": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning.",
+    "notes": "机器人学习领域有一个长期悬而未决的问题：一段机器人操作视频，只告诉你摄像头看到了什么，却不告诉你控制器发出了哪些指令，也不告诉你任务最终有没有成功。这使得把视频直接当作训练数据变得很困难——你不知道机器人在干什么，更不知道它干得好不好。这篇论文要解决的，就是如何把已知动作指令的真实机器人演示，转化成可以大规模使用的合成训练数据，同时保留动作标注、追溯数据来源，但不硬贴一个任务成功与否的标签。",
+    "url": "https://arxiv.org/abs/2612.18985",
+    "upvotes": 29,
+    "audio": "2026-12-14-action-conditioned-video-world-model-as-a-generalist-robotic-af3a54fb.mp3",
+    "size": 3410928,
+    "published": "2026-12-14T10:45:17.137151+00:00"
+  },
+  {
+    "key": "2612.17541",
+    "date": "2026-12-14",
+    "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "abstract": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of π_{0.5} falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it learns to predict already contains the departure that follows the wait, so it learns to guess when to move on instead of waiting for its partner. We propose Fermata, three simple remedies that prevent early departures: they replace the leaked departure with the held waiting pose, mask it from the loss, or hold the left arm with a learned wait detector. Each remedy more than doubles the success rate of π_{0.5} under long pauses, from 10% to between 27% and 34%. On a physical bimanual robot, replacing this departure with the held waiting pose raises success under an 8 s pause from 22% to 50%.",
+    "notes": "机器人和人类或者另一台机器人一起工作，最难的问题之一根本不是\"做什么\"，而是\"什么时候做\"。想象一个场景：两只机械臂要合力把一口锅端起来。左臂已经抓好了左侧的把手，右臂还没抓右侧，但左臂已经开始往上抬了——锅倾斜，任务失败。左臂不是不知道要端锅，它只是不知道要等。这篇论文就是专门研究这个问题的：当机器人策略是从示范中学来的，而合作伙伴的节奏和示范里的不一样时，策略还能跟上吗？",
+    "url": "https://arxiv.org/abs/2612.17541",
+    "upvotes": 35,
+    "audio": "2026-12-14-benchmarking-and-improving-robot-policies-under-timing-shift-da49fbe4.mp3",
+    "size": 5278896,
+    "published": "2026-12-14T10:42:59.020654+00:00"
+  },
+  {
+    "key": "2612.18627",
+    "date": "2026-12-14",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+    "notes": "一个困扰机器人领域研究者很久的问题是：怎样让一个通用机器人代理既能泛化到各种任务和场景，又能以足够低的延迟完成实时物理控制？这两个目标长期以来像两个方向相反的力，很难同时满足。Lento 1.0 这篇论文就是在直接攻这个问题。",
+    "url": "https://arxiv.org/abs/2612.18627",
+    "upvotes": 45,
+    "audio": "2026-12-14-lento-1-0-unlocking-real-time-generalist-robot-use-agents-vi-62574e26.mp3",
+    "size": 5917824,
+    "published": "2026-12-14T10:39:02.013539+00:00"
+  },
+  {
+    "key": "2612.17072",
+    "date": "2026-12-14",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+    "notes": "机器人领域有一个非常实际的痛点：一个开发者花了好几天甚至好几周，好不容易让某个机器人可靠地完成一项任务，积累了大量关于任务结构、感知策略、失败模式和应对方法的经验。但当另一个实验室的开发者想让自己的机器人完成类似任务时，这些宝贵的经验几乎全部消失了，对方还是得从零开始。今天要讲的这篇论文，就是在问一个非常直接的问题：能不能把这些开发经验提炼成一种可以跨机器人、跨平台传递的东西，让接收方不需要重新收集数据、不需要重新训练模型，就能快速把任务跑起来？",
+    "url": "https://arxiv.org/abs/2612.17072",
+    "upvotes": 51,
+    "audio": "2026-12-14-from-my-robot-to-yours-turning-local-experience-into-transfe-4d88d062.mp3",
+    "size": 6097248,
+    "published": "2026-12-14T10:34:21.003511+00:00"
+  },
+  {
+    "key": "2612.16318",
+    "date": "2026-12-14",
+    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
+    "notes": "把一件事做好本来就已经很难了，让一个模型同时学会医学推理、临床决策、多步工具调用、甚至像医生一样在病历里查找证据、在系统里执行操作——这个目标听起来像是把五六个专科医生塞进同一个脑袋。这正是这篇论文想要解决的核心问题。",
+    "url": "https://arxiv.org/abs/2612.16318",
+    "upvotes": 100,
+    "audio": "2026-12-14-lingsante-3-1-flash-pushing-the-frontier-of-medical-intellig-42277686.mp3",
+    "size": 6314832,
+    "published": "2026-12-14T10:30:16.140565+00:00"
+  },
+  {
     "key": "2612.15631",
     "date": "2026-12-11",
     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",

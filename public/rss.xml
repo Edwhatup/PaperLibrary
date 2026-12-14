@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Action-Conditioned Video World Model as a Generalist Robotic Data Platform</title>
+      <description>机器人学习领域有一个长期悬而未决的问题：一段机器人操作视频，只告诉你摄像头看到了什么，却不告诉你控制器发出了哪些指令，也不告诉你任务最终有没有成功。这使得把视频直接当作训练数据变得很困难——你不知道机器人在干什么，更不知道它干得好不好。这篇论文要解决的，就是如何把已知动作指令的真实机器人演示，转化成可以大规模使用的合成训练数据，同时保留动作标注、追溯数据来源，但不硬贴一个任务成功与否的标签。</description>
+      <link>https://arxiv.org/abs/2612.18985</link>
+      <guid isPermaLink="false">2026-12-14-action-conditioned-video-world-model-as-a-generalist-robotic-af3a54fb.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 10:45:17 +0000</pubDate>
+      <itunes:duration>568</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-action-conditioned-video-world-model-as-a-generalist-robotic-af3a54fb.mp3" length="3410928" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</title>
+      <description>机器人和人类或者另一台机器人一起工作，最难的问题之一根本不是"做什么"，而是"什么时候做"。想象一个场景：两只机械臂要合力把一口锅端起来。左臂已经抓好了左侧的把手，右臂还没抓右侧，但左臂已经开始往上抬了——锅倾斜，任务失败。左臂不是不知道要端锅，它只是不知道要等。这篇论文就是专门研究这个问题的：当机器人策略是从示范中学来的，而合作伙伴的节奏和示范里的不一样时，策略还能跟上吗？</description>
+      <link>https://arxiv.org/abs/2612.17541</link>
+      <guid isPermaLink="false">2026-12-14-benchmarking-and-improving-robot-policies-under-timing-shift-da49fbe4.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 10:42:59 +0000</pubDate>
+      <itunes:duration>879</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-benchmarking-and-improving-robot-policies-under-timing-shift-da49fbe4.mp3" length="5278896" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</title>
+      <description>一个困扰机器人领域研究者很久的问题是：怎样让一个通用机器人代理既能泛化到各种任务和场景，又能以足够低的延迟完成实时物理控制？这两个目标长期以来像两个方向相反的力，很难同时满足。Lento 1.0 这篇论文就是在直接攻这个问题。</description>
+      <link>https://arxiv.org/abs/2612.18627</link>
+      <guid isPermaLink="false">2026-12-14-lento-1-0-unlocking-real-time-generalist-robot-use-agents-vi-62574e26.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 10:39:02 +0000</pubDate>
+      <itunes:duration>986</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-lento-1-0-unlocking-real-time-generalist-robot-use-agents-vi-62574e26.mp3" length="5917824" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</title>
+      <description>机器人领域有一个非常实际的痛点：一个开发者花了好几天甚至好几周，好不容易让某个机器人可靠地完成一项任务，积累了大量关于任务结构、感知策略、失败模式和应对方法的经验。但当另一个实验室的开发者想让自己的机器人完成类似任务时，这些宝贵的经验几乎全部消失了，对方还是得从零开始。今天要讲的这篇论文，就是在问一个非常直接的问题：能不能把这些开发经验提炼成一种可以跨机器人、跨平台传递的东西，让接收方不需要重新收集数据、不需要重新训练模型，就能快速把任务跑起来？</description>
+      <link>https://arxiv.org/abs/2612.17072</link>
+      <guid isPermaLink="false">2026-12-14-from-my-robot-to-yours-turning-local-experience-into-transfe-4d88d062.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 10:34:21 +0000</pubDate>
+      <itunes:duration>1016</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-from-my-robot-to-yours-turning-local-experience-into-transfe-4d88d062.mp3" length="6097248" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence</title>
+      <description>把一件事做好本来就已经很难了，让一个模型同时学会医学推理、临床决策、多步工具调用、甚至像医生一样在病历里查找证据、在系统里执行操作——这个目标听起来像是把五六个专科医生塞进同一个脑袋。这正是这篇论文想要解决的核心问题。</description>
+      <link>https://arxiv.org/abs/2612.16318</link>
+      <guid isPermaLink="false">2026-12-14-lingsante-3-1-flash-pushing-the-frontier-of-medical-intellig-42277686.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 10:30:16 +0000</pubDate>
+      <itunes:duration>1052</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-lingsante-3-1-flash-pushing-the-frontier-of-medical-intellig-42277686.mp3" length="6314832" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
       <description>多模态AI系统一直在面对一个根本性的困境：视觉、语言和音频这三种信号，在表示层面上天然是不对齐的。语言有词和短语级别的显式语义，你看到"苹果"这两个字，它直接对应一个概念。但像素图像只是一个数字网格，音频波形只是声压随时间变化的记录，它们本身没有任何显式的语义单元。于是现有的多模态系统不得不花大量计算资源去学习跨模态对齐，把图像压进一个潜空间，把音频也压进另一个潜空间，然后再想办法把这些潜空间和语言对齐。这个对齐过程是整个多模态训练最昂贵、最不透明的部分。Qwen-SVG这篇论文要解决的，正是这个核心矛盾。</description>
       <link>https://arxiv.org/abs/2612.15631</link>

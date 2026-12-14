@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-14
+
+- **Action-Conditioned Video World Model as a Generalist Robotic Data Platform** · 29★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-action-conditioned-video-world-model-as-a-generalist-robotic-af3a54fb.mp3) [arXiv](https://arxiv.org/abs/2612.18985)
+- **Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners** · 35★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-benchmarking-and-improving-robot-policies-under-timing-shift-da49fbe4.mp3) [arXiv](https://arxiv.org/abs/2612.17541)
+- **Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces** · 45★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-lento-1-0-unlocking-real-time-generalist-robot-use-agents-vi-62574e26.mp3) [arXiv](https://arxiv.org/abs/2612.18627)
+- **From My Robot to Yours: Turning Local Experience into Transferable Robot Skills** · 51★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-from-my-robot-to-yours-turning-local-experience-into-transfe-4d88d062.mp3) [arXiv](https://arxiv.org/abs/2612.17072)
+- **LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence** · 100★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-lingsante-3-1-flash-pushing-the-frontier-of-medical-intellig-42277686.mp3) [arXiv](https://arxiv.org/abs/2612.16318)
+
 ## 2026-12-11
 
 - **Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation** · 33★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-11-qwen-svg-unified-vision-language-audio-generation-via-pure-c-620b45e9.mp3) [arXiv](https://arxiv.org/abs/2612.15631)
