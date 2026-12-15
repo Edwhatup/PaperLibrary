@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.20313",
+    "date": "2026-12-15",
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
+    "notes": "训练一个前沿大模型，最贵的不一定是买GPU，而是怎么用GPU。这篇论文要解决的问题，核心就一句话：现有的训练框架把模型能训多大、能跑多快，这两件事都死死绑定在了GPU显存的容量上，而NexTron要把这条绳子剪断。",
+    "url": "https://arxiv.org/abs/2612.20313",
+    "upvotes": 32,
+    "audio": "2026-12-15-nextron-next-generation-training-engine-for-frontier-models-351d9450.mp3",
+    "size": 4136112,
+    "published": "2026-12-15T16:42:36.367421+00:00"
+  },
+  {
+    "key": "2612.19433",
+    "date": "2026-12-15",
+    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+    "abstract": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language models (VLMs) can hallucinate text, struggle with text localization, and are difficult to deploy on edge devices. Dedicated OCR systems such as the first-generation OpenOCR read text more efficiently but remain limited by their model capabilities. General OCR should support multiple recognition paradigms, cover more languages, and maintain high accuracy and fast inference. Achieving these goals requires scalable data construction and efficient task-specific models to advance together. We develop OpenOCRv2, which combines advances in text detection and recognition with a large-scale automated data engine based on heterogeneous model predictions. The data engine aligns the predictions of three heterogeneous annotators at the text-instance level, selects consensus transcriptions while retaining valid text regions, and turns 12M+ diverse images into 60M+ recognition crops and 8M+ detection images. Adding existing open-source data brings the totals to 9M+ detection images and 90M+ recognition crops. OpenOCRv2 pairs a compact 9M-parameter low-rank contour detector with a 37M-parameter autoregressive (AR) recognizer or a 22M-parameter connectionist temporal classification (CTC) recognizer, both based on a strong visual encoder. We compare OpenOCRv2 with eight dedicated OCR systems and seven VLMs on 35 tasks covering end-to-end text spotting, multilingual text reading, short-text and full-page OCR, text grounding, and counting. The AR pipeline ranks among the top three on 29 tasks in the dedicated OCR comparison. With fewer than 50M parameters per pipeline, OpenOCRv2 achieves state-of-the-art general OCR performance while maintaining inference speed comparable to leading systems.",
+    "notes": "现实中的OCR系统需要同时做到三件事：准确识别图像里的文字内容、精确定位每段文字的位置、并且在各种场景和语言下都能高效运行。这三件事单独拿出来都不容易，要同时做好就更难了。这篇来自复旦大学的技术报告，介绍的是OpenOCRv2——一个试图把这三件事都做好的开源通用OCR系统。",
+    "url": "https://arxiv.org/abs/2612.19433",
+    "upvotes": 35,
+    "audio": "2026-12-15-openocrv2-technical-report-towards-the-2-0-era-of-open-sourc-737209c0.mp3",
+    "size": 4393440,
+    "published": "2026-12-15T16:39:55.330368+00:00"
+  },
+  {
+    "key": "2612.21728",
+    "date": "2026-12-15",
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "abstract": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.",
+    "notes": "机器人抓取和放置物体，失败的原因往往不是视觉识别出了问题，而是差了几厘米的空间判断——夹爪没对准，或者放置位置稍微偏了。这篇论文要解决的，正是这个问题：如何让机器人操作策略对三维空间关系更敏感，同时又不增加实际部署时的硬件要求。",
+    "url": "https://arxiv.org/abs/2612.21728",
+    "upvotes": 42,
+    "audio": "2026-12-15-auxgeowam-auxiliary-geometry-denoising-for-world-action-mode-3834cfe8.mp3",
+    "size": 3694608,
+    "published": "2026-12-15T16:36:59.574766+00:00"
+  },
+  {
+    "key": "2612.19038",
+    "date": "2026-12-15",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+    "notes": "当一个机器人手臂要抓取桌上的某个物体，或者自动驾驶汽车要判断前方某辆车距离多远、朝向如何，它们面对的不是一道2D图像题，而是一道3D空间题。问题是：现有的多模态大语言模型，也就是那些能同时理解图像和文字的大模型，本质上都是\"2D中心主义\"的。它们在图像平面里画框、做分类、回答问题，却无法给出一个物体在现实世界中的三维坐标、真实尺寸和朝向。另一方面，那些专门做单目3D检测的模型，确实能预测3D框，但它们只认类别标签，你没法对它说\"帮我找那个最靠近门口、被人遮住一半的东西\"，它听不懂。ArcheOne-3D这篇论文要解决的，就是这两种能力之间的鸿沟——让一个大模型既能听懂自由形式的自然语言指令，又",
+    "url": "https://arxiv.org/abs/2612.19038",
+    "upvotes": 66,
+    "audio": "2026-12-15-archeone-3d-grounding-any-3d-object-in-the-wild-bd0c24ca.mp3",
+    "size": 5747328,
+    "published": "2026-12-15T16:33:48.306612+00:00"
+  },
+  {
+    "key": "2612.18501",
+    "date": "2026-12-15",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "abstract": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
+    "notes": "在物理学的前沿，当最优",
+    "url": "https://arxiv.org/abs/2612.18501",
+    "upvotes": 88,
+    "audio": "2026-12-15-openphysics-bench-measuring-autonomous-ai-research-at-the-fr-e03e3f87.mp3",
+    "size": 5264208,
+    "published": "2026-12-15T16:29:40.529255+00:00"
+  },
+  {
     "key": "2612.18985",
     "date": "2026-12-14",
     "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",

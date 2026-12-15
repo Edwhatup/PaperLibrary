@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-15
+
+- **NexTron: Next-Generation Training Engine for Frontier Models** · 32★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-15-nextron-next-generation-training-engine-for-frontier-models-351d9450.mp3) [arXiv](https://arxiv.org/abs/2612.20313)
+- **OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems** · 35★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-15-openocrv2-technical-report-towards-the-2-0-era-of-open-sourc-737209c0.mp3) [arXiv](https://arxiv.org/abs/2612.19433)
+- **AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models** · 42★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-15-auxgeowam-auxiliary-geometry-denoising-for-world-action-mode-3834cfe8.mp3) [arXiv](https://arxiv.org/abs/2612.21728)
+- **ArcheOne-3D: Grounding Any 3D Object in the Wild** · 66★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-15-archeone-3d-grounding-any-3d-object-in-the-wild-bd0c24ca.mp3) [arXiv](https://arxiv.org/abs/2612.19038)
+- **OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics** · 88★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-15-openphysics-bench-measuring-autonomous-ai-research-at-the-fr-e03e3f87.mp3) [arXiv](https://arxiv.org/abs/2612.18501)
+
 ## 2026-12-14
 
 - **Action-Conditioned Video World Model as a Generalist Robotic Data Platform** · 29★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-14-action-conditioned-video-world-model-as-a-generalist-robotic-af3a54fb.mp3) [arXiv](https://arxiv.org/abs/2612.18985)
