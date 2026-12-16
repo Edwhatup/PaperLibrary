@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-16
+
+- **Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation** · 26★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-16-touch-in-the-loop-hierarchical-visuo-tactile-world-action-mo-72c86e00.mp3) [arXiv](https://arxiv.org/abs/2612.13532)
+- **InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry** · 30★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-16-innovatorvl-v2-a-multimodal-large-language-model-for-scienti-a56136cb.mp3) [arXiv](https://arxiv.org/abs/2612.21257)
+- **AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue** · 33★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-16-av-duplexbench-benchmarking-interaction-dynamics-in-full-dup-0d82663f.mp3) [arXiv](https://arxiv.org/abs/2612.11004)
+- **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go** · 52★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-16-just-in-time-worlds-an-agentic-world-model-that-grows-where--8febc9b0.mp3) [arXiv](https://arxiv.org/abs/2612.22951)
+- **360°-JEPA: Latent Prediction Is All You Need** · 125★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-16-360deg-jepa-latent-prediction-is-all-you-need-8d012a2a.mp3) [arXiv](https://arxiv.org/abs/2612.22573)
+
 ## 2026-12-15
 
 - **NexTron: Next-Generation Training Engine for Frontier Models** · 32★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-15-nextron-next-generation-training-engine-for-frontier-models-351d9450.mp3) [arXiv](https://arxiv.org/abs/2612.20313)
