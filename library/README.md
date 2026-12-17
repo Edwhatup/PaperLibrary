@@ -3,6 +3,12 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-17
+
+- **Concession Aversion: Why Skeptical Language Model Personas Reject True Claims** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-17-concession-aversion-why-skeptical-language-model-personas-re-e36a1a76.mp3) [arXiv](https://arxiv.org/abs/2612.25095)
+- **Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-17-do-loops-count-as-reasoning-steps-on-the-nature-of-recurrenc-21aef226.mp3) [arXiv](https://arxiv.org/abs/2612.25599)
+- **Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies** · 3★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-17-knowing-when-to-stop-risk-controlled-internal-stopping-for-v-d5b8ea92.mp3) [arXiv](https://arxiv.org/abs/2612.19947)
+
 ## 2026-12-16
 
 - **Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation** · 26★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-16-touch-in-the-loop-hierarchical-visuo-tactile-world-action-mo-72c86e00.mp3) [arXiv](https://arxiv.org/abs/2612.13532)

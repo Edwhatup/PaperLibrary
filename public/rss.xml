@@ -8,6 +8,33 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Concession Aversion: Why Skeptical Language Model Personas Reject True Claims</title>
+      <description>有一类人工智能助手的失败，不会让你觉得它笨，反而会让你觉得它很烦。你明明说了一件正确的事，它却嘲讽你、反驳你、甚至假装没听见。这篇论文研究的就是这个问题：当一个语言模型被设定成"质疑型人格"之后，它会不会专门拒绝承认你说对了的事情？研究者给这个现象起了一个名字，叫做"退让厌恶"，英文是Concession Aversion，意思是这个人格在心理上厌恶让步，就像一个好辩的人明知道对方说对了，却死撑着不肯认。</description>
+      <link>https://arxiv.org/abs/2612.25095</link>
+      <guid isPermaLink="false">2026-12-17-concession-aversion-why-skeptical-language-model-personas-re-e36a1a76.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 03:09:15 +0000</pubDate>
+      <itunes:duration>665</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-17-concession-aversion-why-skeptical-language-model-personas-re-e36a1a76.mp3" length="3995136" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models</title>
+      <description>有一类语言模型，它的核心设计是把同一组Transformer层反复执行多遍，每遍叫做一个"循环"，英文叫loop。这种结构被称为循环语言模型，或者looped language model。最近两年，这类模型引发了研究者很大的兴趣，因为它提供了一种不同于写出更长推理链的方式来增加模型在推理时投入的计算量。问题是：这些循环到底在算什么？每一次循环，是不是相当于模型悄悄多想了一步？这篇论文就是专门来回答这个问题的。</description>
+      <link>https://arxiv.org/abs/2612.25599</link>
+      <guid isPermaLink="false">2026-12-17-do-loops-count-as-reasoning-steps-on-the-nature-of-recurrenc-21aef226.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 03:06:52 +0000</pubDate>
+      <itunes:duration>736</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-17-do-loops-count-as-reasoning-steps-on-the-nature-of-recurrenc-21aef226.mp3" length="4416048" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies</title>
+      <description>机器人策略什么时候该停下来，这个问题听起来简单，但它暴露了当前视觉-语言-动作模型一个被系统性忽视的致命缺陷。这篇论文要解决的核心问题是：一个机器人完成了任务之后，如果没有人告诉它该停了，它会不会把刚做好的事情又毁掉？答案是肯定的，而且比你想象的严重得多。</description>
+      <link>https://arxiv.org/abs/2612.19947</link>
+      <guid isPermaLink="false">2026-12-17-knowing-when-to-stop-risk-controlled-internal-stopping-for-v-d5b8ea92.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 03:03:48 +0000</pubDate>
+      <itunes:duration>918</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-17-knowing-when-to-stop-risk-controlled-internal-stopping-for-v-d5b8ea92.mp3" length="5509440" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation</title>
       <description>机器人在做精密插接任务的时候，视觉其实很容易骗人。一个齿轮看起来对准了轴，但轻微的倾斜会让它在插入的瞬间卡住；一根USB插头看起来已经对好了口，但实际上侧面先碰到了边缘。这些细节，摄像头根本看不出来，但手指上的触觉传感器能感受到。这篇论文要解决的核心问题，就是怎么让触觉信号真正发挥作用，不只是作为一个额外的输入，而是深度嵌入到机器人的决策和执行循环里。</description>
       <link>https://arxiv.org/abs/2612.13532</link>
