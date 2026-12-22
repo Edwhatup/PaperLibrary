@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-22
+
+- **Waifu2D: We Animate Illustrations For You** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-waifu2d-we-animate-illustrations-for-you-12ceadda.mp3) [arXiv](https://arxiv.org/abs/2612.20310)
+- **Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-supercharging-visual-generation-observations-insights-and-re-451abb20.mp3) [arXiv](https://arxiv.org/abs/2612.26994)
+- **Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion** · 3★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-solving-tasks-or-building-spaghetti-repositories-spaghettico-4447f13b.mp3) [arXiv](https://arxiv.org/abs/2612.25624)
+- **Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models** · 4★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-mind-the-gap-unraveling-cross-modal-interference-and-evidenc-d9590086.mp3) [arXiv](https://arxiv.org/abs/2612.19105)
+- **CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery** · 11★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-cyberplayground-a-controllable-benchmark-for-repository-leve-be83e22b.mp3) [arXiv](https://arxiv.org/abs/2612.18102)
+
 ## 2026-12-17
 
 - **Concession Aversion: Why Skeptical Language Model Personas Reject True Claims** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-17-concession-aversion-why-skeptical-language-model-personas-re-e36a1a76.mp3) [arXiv](https://arxiv.org/abs/2612.25095)

@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Waifu2D: We Animate Illustrations For You</title>
+      <description>怎么把一张二次元插画变成可以实时互动的活动角色，这是Waifu2D这篇论文要解决的核心问题。</description>
+      <link>https://arxiv.org/abs/2612.20310</link>
+      <guid isPermaLink="false">2026-12-22-waifu2d-we-animate-illustrations-for-you-12ceadda.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 03:59:55 +0000</pubDate>
+      <itunes:duration>973</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-waifu2d-we-animate-illustrations-for-you-12ceadda.mp3" length="5841792" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning</title>
+      <description>扩散模型的强化学习训练，本质上是在解决一个非常棘手的问题：预训练让模型学会了"怎么生成"，但并没有教会它"生成什么才算好"。于是人们引入强化学习，让模型根据奖励信号来调整生成行为。听起来思路很清晰，但实际操作中这件事极难做稳、做好、做大——训练可能极度低效，对超参数高度敏感，或者莫名其妙地崩溃。这篇论文的核心目标，就是系统性地弄清楚：扩散模型的强化学习，到底在哪里卡住了，为什么卡住，以及怎么解决。</description>
+      <link>https://arxiv.org/abs/2612.26994</link>
+      <guid isPermaLink="false">2026-12-22-supercharging-visual-generation-observations-insights-and-re-451abb20.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 03:56:28 +0000</pubDate>
+      <itunes:duration>755</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-supercharging-visual-generation-observations-insights-and-re-451abb20.mp3" length="4535712" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion</title>
+      <description>当前主流的编码智能体评测体系，核心问题是只看"能不能通过测试"，完全不管它写出来的代码将来好不好维护。这篇论文要解决的，正是这个被忽视的痛点。</description>
+      <link>https://arxiv.org/abs/2612.25624</link>
+      <guid isPermaLink="false">2026-12-22-solving-tasks-or-building-spaghetti-repositories-spaghettico-4447f13b.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 03:53:35 +0000</pubDate>
+      <itunes:duration>974</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-solving-tasks-or-building-spaghetti-repositories-spaghettico-4447f13b.mp3" length="5848992" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models</title>
+      <description>当一个模型同时接收视频、语音和环境声音时，它真的能把这些信息按问题的要求正确地组合起来用吗？这篇论文要解决的核心问题就是：现有的"全模态模型"——也就是那些能同时处理图像、视频、音频和文本的大模型——到底能不能在多种模态的证据之间建立正确的关联，同时抵抗来自无关模态的干扰？答案令人清醒，而这篇论文构建了一套非常精密的评测框架来把问题说清楚。</description>
+      <link>https://arxiv.org/abs/2612.19105</link>
+      <guid isPermaLink="false">2026-12-22-mind-the-gap-unraveling-cross-modal-interference-and-evidenc-d9590086.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 03:49:40 +0000</pubDate>
+      <itunes:duration>979</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-mind-the-gap-unraveling-cross-modal-interference-and-evidenc-d9590086.mp3" length="5877216" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</title>
+      <description>当前最强的AI代码审计智能体，在一个新基准上的最高得分只有61.7%，还有超过20%的漏洞被所有模型全部漏掉——这就是这篇论文想要戳破的假象：我们对AI漏洞发现能力的评估，远比实际情况乐观。</description>
+      <link>https://arxiv.org/abs/2612.18102</link>
+      <guid isPermaLink="false">2026-12-22-cyberplayground-a-controllable-benchmark-for-repository-leve-be83e22b.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 03:45:34 +0000</pubDate>
+      <itunes:duration>1065</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-cyberplayground-a-controllable-benchmark-for-repository-leve-be83e22b.mp3" length="6394032" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Concession Aversion: Why Skeptical Language Model Personas Reject True Claims</title>
       <description>有一类人工智能助手的失败，不会让你觉得它笨，反而会让你觉得它很烦。你明明说了一件正确的事，它却嘲讽你、反驳你、甚至假装没听见。这篇论文研究的就是这个问题：当一个语言模型被设定成"质疑型人格"之后，它会不会专门拒绝承认你说对了的事情？研究者给这个现象起了一个名字，叫做"退让厌恶"，英文是Concession Aversion，意思是这个人格在心理上厌恶让步，就像一个好辩的人明知道对方说对了，却死撑着不肯认。</description>
       <link>https://arxiv.org/abs/2612.25095</link>
