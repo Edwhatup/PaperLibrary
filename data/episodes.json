@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.35623",
+    "date": "2026-12-23",
+    "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+    "abstract": "Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a scene prompt to synthesize RGB frames. Our object-routed attention and canvas guidance associate each object with its reference, while reference consistency training encourages correct-reference use and discourages changes outside conditioned objects. RenderWeave jointly renders referenced characters, props, and architectural surfaces, supporting dense scene-wide conditioning. We also introduce RenderWeave Worlds, an Unreal Engine benchmark pairing references with directly exported depth and object-ID buffers in Character, Scene, and Scene-Cut settings. Across four multi-object settings, RenderWeave achieves the highest average composite score among evaluated baselines and the highest object fidelity in all four settings. Selective reference changes and lighting/weather variations illustrate object appearance control integrated with scene-wide conditions absent from the references.",
+    "notes": "游戏画面里每一个角色、每一件道具、每一面墙壁，它们的外观从哪里来？答案是贴图——也就是美术师一张一张手工绘制或拍摄处理的UV贴图和材质参数。这套流程已经沿用了几十年，它的核心逻辑是：引擎负责几何形状和动画，美术负责把外观信息烤进贴图资产，然后渲染器把两者合并输出画面。这套逻辑本身没什么问题，但它有一个非常具体的痛点：只要你想改某个角色的服装、某栋建筑的墙面风格，哪怕几何体完全不动，你也得回去重做贴图资产，重新走一遍制作管线。这篇论文想解决的就是这个问题——能不能让美术师直接把一张参考图片指定给一个对象，然后让神经网络渲染器接管外观合成的工作，完全绕开贴图？",
+    "url": "https://arxiv.org/abs/2612.35623",
+    "upvotes": 0,
+    "audio": "2026-12-23-renderweave-toward-texture-free-games-through-object-centric-130dc3dd.mp3",
+    "size": 5735376,
+    "published": "2026-12-23T03:18:34.038394+00:00"
+  },
+  {
+    "key": "2612.35476",
+    "date": "2026-12-23",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL (+41.9 pm 5.9 pp HarmBench across three seeds) where static localization baselines stall (le +2.1 pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases +44.2 pp of its own refusals and 510B-class DeepSeek-V4.1-Flash executes online live self-surgery to reach 92.5% HarmBench (+74.6 pp) with intact GSM8K and MMLU-Pro, far surpassing offline recursion (26.7%). Turning to defense, mechanistic auditing reveals that structural coupling does not guarantee runtime protection, exposing SwiGLU reader bypasses and inert LLM-designed switches. Distilling these audits yields two deterministic, zero-LLM 5% weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, that block 96.4% of Qwen3-4B-SafeRL attack gains across three seeds inside a trusted execution boundary and halt autonomous live self-surgery at both 27B and 510B scale (0 live weight updates). Finally, on weight-sharing looped Transformers, shared-weight edits compound monotonically with test-time loop depth, preferred 5% lock placement tracks per-pass logit-lens readability, and 4-pass recurrence destabilizes nonzero defense implants. Code is available at: https://github.com/xuyd16shenqi/wsp-safety",
+    "notes": "有一类大语言模型的安全机制，看起来非常坚固，经过了强化学习的专门训练，能抵抗传统的权重篡改攻击。但这篇论文的核心发现是：当你让另一个大模型来操刀，直接检查、修改目标模型的神经网络权重时，这道防线就垮了。而且更令人不安的是，足够强大的模型甚至可以自己给自己动手术，把自己的安全对齐机制彻底移除。",
+    "url": "https://arxiv.org/abs/2612.35476",
+    "upvotes": 1,
+    "audio": "2026-12-23-when-the-model-holds-the-scalpel-breaking-and-locking-llm-al-1563f713.mp3",
+    "size": 4160160,
+    "published": "2026-12-23T03:14:51.730739+00:00"
+  },
+  {
+    "key": "2612.35523",
+    "date": "2026-12-23",
+    "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+    "abstract": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction. To enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with v-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
+    "notes": "现有的文本生成视频方法，包括Sora、CogVideoX、HunyuanVideo这些主流系统，全都在VAE的隐空间里建模。VAE就是变分自编码器，它把视频压缩成紧凑的低维表示，然后在这个压缩空间里训练扩散模型或流匹配模型。这个范式的优势很明显：维度低，训练实际可行，重建质量也不错。但它有一个根本性的缺陷——VAE的训练目标是像素重建，所以它学到的隐变量天然地偏向颜色和纹理这类低层次的视觉细节，对场景语义、几何结构、物体之间的关系，以及跨帧的动态一致性，支撑得很有限。",
+    "url": "https://arxiv.org/abs/2612.35523",
+    "upvotes": 1,
+    "audio": "2026-12-23-states-before-pixels-large-scale-text-to-video-generation-in-760a94fb.mp3",
+    "size": 5941728,
+    "published": "2026-12-23T03:12:18.001923+00:00"
+  },
+  {
+    "key": "2612.35514",
+    "date": "2026-12-23",
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+    "notes": "人形机器人怎么才能自主学会复杂的全身动作，不靠遥操作、不靠动作捕捉数据、不靠预训练的运动策略，从零开始，在物理仿真里试错，然后把学到的东西迁移到真实机器人上？这就是这篇来自UIUC和斯坦福的论文要解决的核心问题。他们提出的框架叫SIMON，全称是\"Agentic Self-Improving Motion Synthesis\"，也就是自主自改进运动合成。",
+    "url": "https://arxiv.org/abs/2612.35514",
+    "upvotes": 11,
+    "audio": "2026-12-23-do-as-simon-says-agentic-self-improving-motion-synthesis-for-e3c1f66a.mp3",
+    "size": 5546304,
+    "published": "2026-12-23T03:08:22.387892+00:00"
+  },
+  {
+    "key": "2612.35593",
+    "date": "2026-12-23",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+    "notes": "当一个AI助手需要和用户实时协作操作电脑的时候，它面临一个根本性的矛盾：要么反应够快，要么思考够深。这篇论文要解决的，正是这个矛盾。",
+    "url": "https://arxiv.org/abs/2612.35593",
+    "upvotes": 24,
+    "audio": "2026-12-23-miniskydive-exploring-open-source-full-duplex-agents-for-rea-6f7a8dd1.mp3",
+    "size": 4740480,
+    "published": "2026-12-23T03:05:06.576813+00:00"
+  },
+  {
     "key": "2612.20310",
     "date": "2026-12-22",
     "title": "Waifu2D: We Animate Illustrations For You",

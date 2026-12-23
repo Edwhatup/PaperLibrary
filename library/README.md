@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-23
+
+- **RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-renderweave-toward-texture-free-games-through-object-centric-130dc3dd.mp3) [arXiv](https://arxiv.org/abs/2612.35623)
+- **When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-when-the-model-holds-the-scalpel-breaking-and-locking-llm-al-1563f713.mp3) [arXiv](https://arxiv.org/abs/2612.35476)
+- **States Before Pixels: Large-scale Text-to-Video Generation in Representation Space** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-states-before-pixels-large-scale-text-to-video-generation-in-760a94fb.mp3) [arXiv](https://arxiv.org/abs/2612.35523)
+- **Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots** · 11★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-do-as-simon-says-agentic-self-improving-motion-synthesis-for-e3c1f66a.mp3) [arXiv](https://arxiv.org/abs/2612.35514)
+- **MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction** · 24★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-miniskydive-exploring-open-source-full-duplex-agents-for-rea-6f7a8dd1.mp3) [arXiv](https://arxiv.org/abs/2612.35593)
+
 ## 2026-12-22
 
 - **Waifu2D: We Animate Illustrations For You** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-22-waifu2d-we-animate-illustrations-for-you-12ceadda.mp3) [arXiv](https://arxiv.org/abs/2612.20310)

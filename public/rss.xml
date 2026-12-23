@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering</title>
+      <description>游戏画面里每一个角色、每一件道具、每一面墙壁，它们的外观从哪里来？答案是贴图——也就是美术师一张一张手工绘制或拍摄处理的UV贴图和材质参数。这套流程已经沿用了几十年，它的核心逻辑是：引擎负责几何形状和动画，美术负责把外观信息烤进贴图资产，然后渲染器把两者合并输出画面。这套逻辑本身没什么问题，但它有一个非常具体的痛点：只要你想改某个角色的服装、某栋建筑的墙面风格，哪怕几何体完全不动，你也得回去重做贴图资产，重新走一遍制作管线。这篇论文想解决的就是这个问题——能不能让美术师直接把一张参考图片指定给一个对象，然后让神经网络渲染器接管外观合成的工作，完全绕开贴图？</description>
+      <link>https://arxiv.org/abs/2612.35623</link>
+      <guid isPermaLink="false">2026-12-23-renderweave-toward-texture-free-games-through-object-centric-130dc3dd.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 03:18:34 +0000</pubDate>
+      <itunes:duration>955</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-renderweave-toward-texture-free-games-through-object-centric-130dc3dd.mp3" length="5735376" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space</title>
+      <description>有一类大语言模型的安全机制，看起来非常坚固，经过了强化学习的专门训练，能抵抗传统的权重篡改攻击。但这篇论文的核心发现是：当你让另一个大模型来操刀，直接检查、修改目标模型的神经网络权重时，这道防线就垮了。而且更令人不安的是，足够强大的模型甚至可以自己给自己动手术，把自己的安全对齐机制彻底移除。</description>
+      <link>https://arxiv.org/abs/2612.35476</link>
+      <guid isPermaLink="false">2026-12-23-when-the-model-holds-the-scalpel-breaking-and-locking-llm-al-1563f713.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 03:14:51 +0000</pubDate>
+      <itunes:duration>693</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-when-the-model-holds-the-scalpel-breaking-and-locking-llm-al-1563f713.mp3" length="4160160" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</title>
+      <description>现有的文本生成视频方法，包括Sora、CogVideoX、HunyuanVideo这些主流系统，全都在VAE的隐空间里建模。VAE就是变分自编码器，它把视频压缩成紧凑的低维表示，然后在这个压缩空间里训练扩散模型或流匹配模型。这个范式的优势很明显：维度低，训练实际可行，重建质量也不错。但它有一个根本性的缺陷——VAE的训练目标是像素重建，所以它学到的隐变量天然地偏向颜色和纹理这类低层次的视觉细节，对场景语义、几何结构、物体之间的关系，以及跨帧的动态一致性，支撑得很有限。</description>
+      <link>https://arxiv.org/abs/2612.35523</link>
+      <guid isPermaLink="false">2026-12-23-states-before-pixels-large-scale-text-to-video-generation-in-760a94fb.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 03:12:18 +0000</pubDate>
+      <itunes:duration>990</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-states-before-pixels-large-scale-text-to-video-generation-in-760a94fb.mp3" length="5941728" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</title>
+      <description>人形机器人怎么才能自主学会复杂的全身动作，不靠遥操作、不靠动作捕捉数据、不靠预训练的运动策略，从零开始，在物理仿真里试错，然后把学到的东西迁移到真实机器人上？这就是这篇来自UIUC和斯坦福的论文要解决的核心问题。他们提出的框架叫SIMON，全称是"Agentic Self-Improving Motion Synthesis"，也就是自主自改进运动合成。</description>
+      <link>https://arxiv.org/abs/2612.35514</link>
+      <guid isPermaLink="false">2026-12-23-do-as-simon-says-agentic-self-improving-motion-synthesis-for-e3c1f66a.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 03:08:22 +0000</pubDate>
+      <itunes:duration>924</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-do-as-simon-says-agentic-self-improving-motion-synthesis-for-e3c1f66a.mp3" length="5546304" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</title>
+      <description>当一个AI助手需要和用户实时协作操作电脑的时候，它面临一个根本性的矛盾：要么反应够快，要么思考够深。这篇论文要解决的，正是这个矛盾。</description>
+      <link>https://arxiv.org/abs/2612.35593</link>
+      <guid isPermaLink="false">2026-12-23-miniskydive-exploring-open-source-full-duplex-agents-for-rea-6f7a8dd1.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 03:05:06 +0000</pubDate>
+      <itunes:duration>790</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-miniskydive-exploring-open-source-full-duplex-agents-for-rea-6f7a8dd1.mp3" length="4740480" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Waifu2D: We Animate Illustrations For You</title>
       <description>怎么把一张二次元插画变成可以实时互动的活动角色，这是Waifu2D这篇论文要解决的核心问题。</description>
       <link>https://arxiv.org/abs/2612.20310</link>
