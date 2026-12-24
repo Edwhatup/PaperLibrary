@@ -1,0 +1,52 @@
+[
+  {
+    "date": "2026-12-24",
+    "arxiv_id": "2612.34691",
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics.\n  We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
+    "upvotes": 9,
+    "url": "https://arxiv.org/abs/2612.34691",
+    "pdf": "https://arxiv.org/pdf/2612.34691",
+    "hf_url": "https://huggingface.co/papers/2612.34691"
+  },
+  {
+    "date": "2026-12-24",
+    "arxiv_id": "2612.29884",
+    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+    "abstract": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean tinyVM pool and hot-swaps each agent's SandFS (the agent's rootfs) through virtio-fs. Warm gateway P95 is 0.88-0.96 ms, cold P95 is 1.99-2.19 ms, and asynchronous swap-out is approximately 3.1 ms; one tinyVM reaches up to 183 reuses/s under ideal pacing and 50-100 agent reuses/s under realistic traffic. In the bare-metal Claude Code run, Sandswap-layer overhead is 8.2 ms across six sandbox calls, a mean of 1.37 ms per call and less than 0.1% of the agent loop. This report details the mechanism, the four-layer isolation stack, and the design choices that make the swap path ultra-low-latency.",
+    "upvotes": 1,
+    "url": "https://arxiv.org/abs/2612.29884",
+    "pdf": "https://arxiv.org/pdf/2612.29884",
+    "hf_url": "https://huggingface.co/papers/2612.29884"
+  },
+  {
+    "date": "2026-12-24",
+    "arxiv_id": "2612.38500",
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "abstract": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.",
+    "upvotes": 1,
+    "url": "https://arxiv.org/abs/2612.38500",
+    "pdf": "https://arxiv.org/pdf/2612.38500",
+    "hf_url": "https://huggingface.co/papers/2612.38500"
+  },
+  {
+    "date": "2026-12-24",
+    "arxiv_id": "2612.20083",
+    "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+    "abstract": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete environment state, as is typical in real-world settings, RGB-D-based view generation retains much of the improvement (49.4\\% on RoboLab). We find that the policy identifies context-dependent visual information needs and selects viewpoints accordingly, with approximately 80\\% of requested views adequately revealing the intended targets and 15\\% partially revealing them. Beyond target visibility, 88\\% of requested views provide visual information complementary to existing observations. The policy leverages acquired visual evidence in action decisions, with active perception improving action success across manipulation phases and enabling more effective failure recovery. Nevertheless, failure cases reveal persistent limitations in visual interpretation, embodiment-aware planning, and reasoning about manipulation affordances.",
+    "upvotes": 1,
+    "url": "https://arxiv.org/abs/2612.20083",
+    "pdf": "https://arxiv.org/pdf/2612.20083",
+    "hf_url": "https://huggingface.co/papers/2612.20083"
+  },
+  {
+    "date": "2026-12-24",
+    "arxiv_id": "2612.32469",
+    "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+    "abstract": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -- like win rates or utility values -- for each individual policy in this infinite space. To handle this challenge, we propose to represent policies as feature vectors consisting of a finite set of meaningful attributes. For example, among a set of policies with similar performance, some may be more intuitive or more amenable to human intervention. To maximize the value of each user query, we employ a novel filtering technique to avoid presenting policies that are dominated in all dimensions, as repeated selections of clearly superior policies provides little information. We validate our method with experiments on synthetic preference data on two RL environments. We show that it produces RL policies that are not only better-aligned with user preferences but also more efficient in the number of user queries.",
+    "upvotes": 1,
+    "url": "https://arxiv.org/abs/2612.32469",
+    "pdf": "https://arxiv.org/pdf/2612.32469",
+    "hf_url": "https://huggingface.co/papers/2612.32469"
+  }
+]

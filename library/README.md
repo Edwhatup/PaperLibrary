@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-24
+
+- **Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-aligning-agent-policies-with-preferences-human-centered-inte-fc4064dd.mp3) [arXiv](https://arxiv.org/abs/2612.32469)
+- **Understanding Active Perception in MLLM-Based Robot Policies** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-understanding-active-perception-in-mllm-based-robot-policies-cfe07f32.mp3) [arXiv](https://arxiv.org/abs/2612.20083)
+- **Imagining: Text-Only Training for Streaming Omni-Modal Interaction** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-imagining-text-only-training-for-streaming-omni-modal-intera-d2ff525b.mp3) [arXiv](https://arxiv.org/abs/2612.38500)
+- **Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-sandswap-compute-disk-decoupled-tinyvm-pooling-for-milliseco-fba585b4.mp3) [arXiv](https://arxiv.org/abs/2612.29884)
+- **LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation** · 9★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-livegenebench-evaluating-autonomous-ai-agents-on-prospective-e574d597.mp3) [arXiv](https://arxiv.org/abs/2612.34691)
+
 ## 2026-12-23
 
 - **RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-23-renderweave-toward-texture-free-games-through-object-centric-130dc3dd.mp3) [arXiv](https://arxiv.org/abs/2612.35623)

@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning</title>
+      <description>强化学习里有一个长期被忽视的问题：我们训练出来的智能体策略，往往只追求奖励最大化，却完全不考虑人类到底想要什么样的策略。这篇论文专门来解决这个问题，它的完整标题是"将智能体策略与偏好对齐：以人为中心的可解释强化学习"，作者来自卡内基梅隆大学和罗格斯大学。</description>
+      <link>https://arxiv.org/abs/2612.32469</link>
+      <guid isPermaLink="false">2026-12-24-aligning-agent-policies-with-preferences-human-centered-inte-fc4064dd.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 03:20:16 +0000</pubDate>
+      <itunes:duration>1043</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-aligning-agent-policies-with-preferences-human-centered-inte-fc4064dd.mp3" length="6262992" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Understanding Active Perception in MLLM-Based Robot Policies</title>
+      <description>多模态大语言模型作为通用机器人策略展现出了巨大的潜力，然而它们在执行可靠的机器人操作时，能力仍然十分有限。尽管在操作过程中，视觉信息的需求会不断演变，但现有的基于大模型的机器人策略绝大多数仍然依赖于预定义的固定视角。为了解决这个问题，我们在大模型的决策过程中引入了主动感知，允许模型自身在无需额外策略训练的情况下，自主决定是否需要以及从哪些视角来获取额外的观察。如果假设在生成视图时可以访问完整的环境状态，那么主动感知能够将十七个机器人实验室任务的成功率从百分之二十二点四大幅提升到百分之五十六点五，并且在六个困难级别的同类基准测试中，将成功率从百分之二十六点七提升到百分之五十一点七。在无法访问完整</description>
+      <link>https://arxiv.org/abs/2612.20083</link>
+      <guid isPermaLink="false">2026-12-24-understanding-active-perception-in-mllm-based-robot-policies-cfe07f32.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 03:16:05 +0000</pubDate>
+      <itunes:duration>1227</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-understanding-active-perception-in-mllm-based-robot-policies-cfe07f32.mp3" length="7366752" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Imagining: Text-Only Training for Streaming Omni-Modal Interaction</title>
+      <description>有这样一个场景：你正在厨房里，面前放着一台厨房秤，旁边有个计时器。你对着一个AI说，每次计时器响的时候告诉我秤上显示的重量。计时器还没响，AI得保持沉默。计时器响了，AI得立刻开口说"185克"。计时器又响了，哪怕重量没变，AI也得再说一次，因为你要的是每次都报告。</description>
+      <link>https://arxiv.org/abs/2612.38500</link>
+      <guid isPermaLink="false">2026-12-24-imagining-text-only-training-for-streaming-omni-modal-intera-d2ff525b.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 03:11:51 +0000</pubDate>
+      <itunes:duration>845</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-imagining-text-only-training-for-streaming-omni-modal-intera-d2ff525b.mp3" length="5072688" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes</title>
+      <description>现在AI代码执行沙箱面临一个非常奇怪的效率悖论：一个AI智能体真正执行工具的时间可能只有零点几秒，但为了启动一个隔离环境来运行这个工具，系统却要花上几百毫秒甚至半秒钟。这篇论文就是要正面解决这个问题，它提出了一个叫Sandswap的系统，核心思路是把计算和磁盘彻底解耦，让沙箱的启动延迟降到毫秒以内。</description>
+      <link>https://arxiv.org/abs/2612.29884</link>
+      <guid isPermaLink="false">2026-12-24-sandswap-compute-disk-decoupled-tinyvm-pooling-for-milliseco-fba585b4.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 03:08:27 +0000</pubDate>
+      <itunes:duration>850</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-sandswap-compute-disk-decoupled-tinyvm-pooling-for-milliseco-fba585b4.mp3" length="5104800" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</title>
+      <description>人工智能能不能真正发现新的人类疾病基因？这是这篇论文试图回答的核心问题。不是在已知答案的题库里做选择题，而是给一个AI智能体锁定在2022年之前的知识库里，让它用这些"过期"数据去预测2022年到2026年之间湿实验和临床研究后来才证实的结论。如果它能做到，说明它真的在推理；如果它只是把训练数据里背过的东西复述一遍，那不叫科学发现，叫记忆检索。</description>
+      <link>https://arxiv.org/abs/2612.34691</link>
+      <guid isPermaLink="false">2026-12-24-livegenebench-evaluating-autonomous-ai-agents-on-prospective-e574d597.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 03:05:15 +0000</pubDate>
+      <itunes:duration>904</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-livegenebench-evaluating-autonomous-ai-agents-on-prospective-e574d597.mp3" length="5427216" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering</title>
       <description>游戏画面里每一个角色、每一件道具、每一面墙壁，它们的外观从哪里来？答案是贴图——也就是美术师一张一张手工绘制或拍摄处理的UV贴图和材质参数。这套流程已经沿用了几十年，它的核心逻辑是：引擎负责几何形状和动画，美术负责把外观信息烤进贴图资产，然后渲染器把两者合并输出画面。这套逻辑本身没什么问题，但它有一个非常具体的痛点：只要你想改某个角色的服装、某栋建筑的墙面风格，哪怕几何体完全不动，你也得回去重做贴图资产，重新走一遍制作管线。这篇论文想解决的就是这个问题——能不能让美术师直接把一张参考图片指定给一个对象，然后让神经网络渲染器接管外观合成的工作，完全绕开贴图？</description>
       <link>https://arxiv.org/abs/2612.35623</link>
