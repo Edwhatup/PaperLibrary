@@ -8,6 +8,33 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>WorldVerse: Any Views To Compose, One World To Traverse</title>
+      <description>有一个问题摆在眼前：当一个人工智能系统需要同时做到"可以随意跳到任意视角拍照"，又要"沿着连续路径流畅漫游"，还要"回到之前去过的地方时认得出来"，现有的方法全都只能满足其中一两个需求，没有谁能三件事一起做好。这篇论文要解决的，正是这个在三维世界生成领域长期悬而未决的矛盾。</description>
+      <link>https://arxiv.org/abs/2612.39578</link>
+      <guid isPermaLink="false">2026-12-25-worldverse-any-views-to-compose-one-world-to-traverse-b3812101.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 03:02:26 +0000</pubDate>
+      <itunes:duration>606</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-25-worldverse-any-views-to-compose-one-world-to-traverse-b3812101.mp3" length="3640032" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Omni-Agent: Harnessing Agents for Any Modality</title>
+      <description>现在的大语言模型能处理文本、图片、音频、视频，但真实世界里人们手头的文件远不止这四类。一个医生有DICOM格式的CT扫描切片，一个地震学家有miniSEED格式的地震波形，一个工厂工程师有振动传感器记录的原始二进制信号，一个神经科学家有EDF格式的整夜脑电图。这篇论文要解决的核心问题就是：当用户把这类文件丢给一个AI系统，让它读懂内容并回答问题的时候，现有的系统为什么会失败，又该怎么系统性地修好这个漏洞。</description>
+      <link>https://arxiv.org/abs/2612.35524</link>
+      <guid isPermaLink="false">2026-12-25-omni-agent-harnessing-agents-for-any-modality-97ea2d1c.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 03:00:02 +0000</pubDate>
+      <itunes:duration>1105</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-25-omni-agent-harnessing-agents-for-any-modality-97ea2d1c.mp3" length="6632352" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts</title>
+      <description>把多个专门训练的AI模型合并成一个单一模型，同时不损失各自的专长能力——这是一个在工程实践中非常现实的需求。这篇论文要解决的，正是这个问题在强化学习场景下遇到的一道特殊难关。</description>
+      <link>https://arxiv.org/abs/2612.39741</link>
+      <guid isPermaLink="false">2026-12-25-desa-delivered-energy-spectral-allocation-for-merging-reinfo-39c10a68.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 02:56:03 +0000</pubDate>
+      <itunes:duration>680</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-25-desa-delivered-energy-spectral-allocation-for-merging-reinfo-39c10a68.mp3" length="4085424" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning</title>
       <description>强化学习里有一个长期被忽视的问题：我们训练出来的智能体策略，往往只追求奖励最大化，却完全不考虑人类到底想要什么样的策略。这篇论文专门来解决这个问题，它的完整标题是"将智能体策略与偏好对齐：以人为中心的可解释强化学习"，作者来自卡内基梅隆大学和罗格斯大学。</description>
       <link>https://arxiv.org/abs/2612.32469</link>

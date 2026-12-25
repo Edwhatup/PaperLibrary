@@ -3,6 +3,12 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-25
+
+- **WorldVerse: Any Views To Compose, One World To Traverse** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-25-worldverse-any-views-to-compose-one-world-to-traverse-b3812101.mp3) [arXiv](https://arxiv.org/abs/2612.39578)
+- **Omni-Agent: Harnessing Agents for Any Modality** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-25-omni-agent-harnessing-agents-for-any-modality-97ea2d1c.mp3) [arXiv](https://arxiv.org/abs/2612.35524)
+- **DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-25-desa-delivered-energy-spectral-allocation-for-merging-reinfo-39c10a68.mp3) [arXiv](https://arxiv.org/abs/2612.39741)
+
 ## 2026-12-24
 
 - **Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-24-aligning-agent-policies-with-preferences-human-centered-inte-fc4064dd.mp3) [arXiv](https://arxiv.org/abs/2612.32469)
