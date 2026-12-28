@@ -8,6 +8,15 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</title>
+      <description>告诉一个语言模型它喜爱大象，然后让它继续填写一串三位数——它写出来的数字，平均会比一个被告知喜爱老鼠的模型更大。任务里没有提到任何动物，输出里也没有，但数字却按照动物的体重排好了序。这就是这篇论文要研究的核心问题：语言模型在执行一个看似毫无关联的任务时，是否真的在输出里留下了关于它所"喜好"之物的语义信息？</description>
+      <link>https://arxiv.org/abs/2612.40074</link>
+      <guid isPermaLink="false">2026-12-28-love-an-elephant-write-larger-numbers-subliminal-traces-carr-62b92c1b.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 02:37:02 +0000</pubDate>
+      <itunes:duration>735</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-28-love-an-elephant-write-larger-numbers-subliminal-traces-carr-62b92c1b.mp3" length="4415040" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>WorldVerse: Any Views To Compose, One World To Traverse</title>
       <description>有一个问题摆在眼前：当一个人工智能系统需要同时做到"可以随意跳到任意视角拍照"，又要"沿着连续路径流畅漫游"，还要"回到之前去过的地方时认得出来"，现有的方法全都只能满足其中一两个需求，没有谁能三件事一起做好。这篇论文要解决的，正是这个在三维世界生成领域长期悬而未决的矛盾。</description>
       <link>https://arxiv.org/abs/2612.39578</link>

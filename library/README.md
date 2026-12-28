@@ -3,6 +3,10 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-28
+
+- **Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-28-love-an-elephant-write-larger-numbers-subliminal-traces-carr-62b92c1b.mp3) [arXiv](https://arxiv.org/abs/2612.40074)
+
 ## 2026-12-25
 
 - **WorldVerse: Any Views To Compose, One World To Traverse** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-25-worldverse-any-views-to-compose-one-world-to-traverse-b3812101.mp3) [arXiv](https://arxiv.org/abs/2612.39578)
