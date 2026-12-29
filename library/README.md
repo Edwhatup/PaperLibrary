@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-29
+
+- **Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-unsupervised-joint-segmentation-and-decipherment-of-substitu-6466667a.mp3) [arXiv](https://arxiv.org/abs/2612.38874)
+- **Code2World2Action: Code-Guided World Action Models** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-code2world2action-code-guided-world-action-models-9b59a62c.mp3) [arXiv](https://arxiv.org/abs/2612.42338)
+- **Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents** · 2★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-chronicle-a-unified-data-post-training-and-evaluation-framew-eac27f2b.mp3) [arXiv](https://arxiv.org/abs/2612.41890)
+- **Improving Generalist Policies via Contrastive Flow at Test-Time** · 4★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-improving-generalist-policies-via-contrastive-flow-at-test-t-0a360c08.mp3) [arXiv](https://arxiv.org/abs/2612.27445)
+- **TerraWeld: Persistent 3D Worlds from Imperfect Generated Views** · 10★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-terraweld-persistent-3d-worlds-from-imperfect-generated-view-f15f19f0.mp3) [arXiv](https://arxiv.org/abs/2612.42213)
+
 ## 2026-12-28
 
 - **Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-28-love-an-elephant-write-larger-numbers-subliminal-traces-carr-62b92c1b.mp3) [arXiv](https://arxiv.org/abs/2612.40074)

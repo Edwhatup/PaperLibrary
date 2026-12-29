@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</title>
+      <description>档案库里至今躺着成千上万封用代换密码写成的主题信件与外交密函，其中许多直到今天都还没有被真正读懂。自动化解密在面对没有词边界的密文时会变得异常困难。如果再碰上一个密码符号能代表多个字母、多个密码符号代表同一个字母也就是同音异义，或者夹杂着没有实际意义的空字符和词边界时，情况就会变得更加棘手。现有的自动化工具通常假设输入的密文已经是切分好的，因此很难直接处理这些错综复杂的现实情况。为了解决这一难题，这项研究提出了一种基于正则化期望最大化算法的无监督方法，能够仅仅利用密文本身以及目标语言的通用参考语料库，同时推断出密文的切分边界和解密密钥。在对七个有着已知真实解密的未切分历史密码进行测试时，这种新</description>
+      <link>https://arxiv.org/abs/2612.38874</link>
+      <guid isPermaLink="false">2026-12-29-unsupervised-joint-segmentation-and-decipherment-of-substitu-6466667a.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 04:47:41 +0000</pubDate>
+      <itunes:duration>664</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-unsupervised-joint-segmentation-and-decipherment-of-substitu-6466667a.mp3" length="3984048" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Code2World2Action: Code-Guided World Action Models</title>
+      <description>机器人操作领域有一个核心难题：让机器人理解一条语言指令，然后正确地完成任务。最近几年，一类叫做"世界动作模型"的方法开始流行。它的思路是，先让模型预测一段关于任务会怎样展开的视频，再从这段视频里提取出机器人该执行的动作。这个框架很优雅，但它有一个致命的软肋——模型必须凭空想象任务会如何进行，而一旦想象出错，错误就会直接传递到机器人的动作上。今天要讲的这篇论文，就是在正面解决这个问题的。</description>
+      <link>https://arxiv.org/abs/2612.42338</link>
+      <guid isPermaLink="false">2026-12-29-code2world2action-code-guided-world-action-models-9b59a62c.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 04:44:52 +0000</pubDate>
+      <itunes:duration>1043</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-code2world2action-code-guided-world-action-models-9b59a62c.mp3" length="6258672" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</title>
+      <description>有一类语音AI系统正在悄悄突破我们对"对话助手"的想象边界——它不再是你说一句、它答一句的轮流模式，而是能在你说话的同时持续感知环境、同时调度后台去执行复杂任务、同时随时准备被你打断或修改指令。这种系统叫做双脑语音智能体，也就是dual-brain voice agent。今天要讲的这篇论文，Chronicle，正是为了解决构建和评估这类系统时遭遇的三个核心瓶颈而生的。</description>
+      <link>https://arxiv.org/abs/2612.41890</link>
+      <guid isPermaLink="false">2026-12-29-chronicle-a-unified-data-post-training-and-evaluation-framew-eac27f2b.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 04:41:04 +0000</pubDate>
+      <itunes:duration>961</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-chronicle-a-unified-data-post-training-and-evaluation-framew-eac27f2b.mp3" length="5768640" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Improving Generalist Policies via Contrastive Flow at Test-Time</title>
+      <description>机器人策略有一个让人头疼的老问题：你在训练场景里教会了它该怎么做，但只要测试时场景稍微变化一点，它就会原地犯错。这篇论文要解决的，正是这个分布偏移下机器人动作不可靠的问题，而且它给出的解法不需要重新训练模型，不需要额外的辅助模型，只在推理阶段动一点手脚，就能让已有的策略大幅变好。</description>
+      <link>https://arxiv.org/abs/2612.27445</link>
+      <guid isPermaLink="false">2026-12-29-improving-generalist-policies-via-contrastive-flow-at-test-t-0a360c08.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 04:37:42 +0000</pubDate>
+      <itunes:duration>548</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-improving-generalist-policies-via-contrastive-flow-at-test-t-0a360c08.mp3" length="3289104" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</title>
+      <description>如何把生成式AI产生的"有缺陷的视图"重建成一个能让你自由漫游的完整3D世界，这是TerraWeld这篇论文要正面解决的核心问题。</description>
+      <link>https://arxiv.org/abs/2612.42213</link>
+      <guid isPermaLink="false">2026-12-29-terraweld-persistent-3d-worlds-from-imperfect-generated-view-f15f19f0.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 04:35:06 +0000</pubDate>
+      <itunes:duration>594</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-terraweld-persistent-3d-worlds-from-imperfect-generated-view-f15f19f0.mp3" length="3567312" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</title>
       <description>告诉一个语言模型它喜爱大象，然后让它继续填写一串三位数——它写出来的数字，平均会比一个被告知喜爱老鼠的模型更大。任务里没有提到任何动物，输出里也没有，但数字却按照动物的体重排好了序。这就是这篇论文要研究的核心问题：语言模型在执行一个看似毫无关联的任务时，是否真的在输出里留下了关于它所"喜好"之物的语义信息？</description>
       <link>https://arxiv.org/abs/2612.40074</link>

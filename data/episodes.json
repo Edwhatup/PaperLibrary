@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.38874",
+    "date": "2026-12-29",
+    "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+    "abstract": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperforms the existing methods we test. When the ciphertext is segmented and each cipher element stands for just one letter, existing tools can still lead. On a previously undeciphered letter of Cosimo I de' Medici without a surviving key, our method recovers readable Italian that matches historical accounts. We also release a web interface and plan to release an open-source library.",
+    "notes": "档案库里至今躺着成千上万封用代换密码写成的主题信件与外交密函，其中许多直到今天都还没有被真正读懂。自动化解密在面对没有词边界的密文时会变得异常困难。如果再碰上一个密码符号能代表多个字母、多个密码符号代表同一个字母也就是同音异义，或者夹杂着没有实际意义的空字符和词边界时，情况就会变得更加棘手。现有的自动化工具通常假设输入的密文已经是切分好的，因此很难直接处理这些错综复杂的现实情况。为了解决这一难题，这项研究提出了一种基于正则化期望最大化算法的无监督方法，能够仅仅利用密文本身以及目标语言的通用参考语料库，同时推断出密文的切分边界和解密密钥。在对七个有着已知真实解密的未切分历史密码进行测试时，这种新",
+    "url": "https://arxiv.org/abs/2612.38874",
+    "upvotes": 0,
+    "audio": "2026-12-29-unsupervised-joint-segmentation-and-decipherment-of-substitu-6466667a.mp3",
+    "size": 3984048,
+    "published": "2026-12-29T04:47:41.262790+00:00"
+  },
+  {
+    "key": "2612.42338",
+    "date": "2026-12-29",
+    "title": "Code2World2Action: Code-Guided World Action Models",
+    "abstract": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot's viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM's learned control, so the same policy handles unseen tasks and layouts without new human videos. Across seven unseen RoboTwin 2.0 tasks, the same WAM achieves a mean success rate of 61.6% with twin videos and 54.6% with human videos when fine-tuned on the same robot episodes. On a real robot, Coding-WAM places a previously unseen can at the specified target in 24 of 30 trials across novel layouts.",
+    "notes": "机器人操作领域有一个核心难题：让机器人理解一条语言指令，然后正确地完成任务。最近几年，一类叫做\"世界动作模型\"的方法开始流行。它的思路是，先让模型预测一段关于任务会怎样展开的视频，再从这段视频里提取出机器人该执行的动作。这个框架很优雅，但它有一个致命的软肋——模型必须凭空想象任务会如何进行，而一旦想象出错，错误就会直接传递到机器人的动作上。今天要讲的这篇论文，就是在正面解决这个问题的。",
+    "url": "https://arxiv.org/abs/2612.42338",
+    "upvotes": 1,
+    "audio": "2026-12-29-code2world2action-code-guided-world-action-models-9b59a62c.mp3",
+    "size": 6258672,
+    "published": "2026-12-29T04:44:52.197220+00:00"
+  },
+  {
+    "key": "2612.41890",
+    "date": "2026-12-29",
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "abstract": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.",
+    "notes": "有一类语音AI系统正在悄悄突破我们对\"对话助手\"的想象边界——它不再是你说一句、它答一句的轮流模式，而是能在你说话的同时持续感知环境、同时调度后台去执行复杂任务、同时随时准备被你打断或修改指令。这种系统叫做双脑语音智能体，也就是dual-brain voice agent。今天要讲的这篇论文，Chronicle，正是为了解决构建和评估这类系统时遭遇的三个核心瓶颈而生的。",
+    "url": "https://arxiv.org/abs/2612.41890",
+    "upvotes": 2,
+    "audio": "2026-12-29-chronicle-a-unified-data-post-training-and-evaluation-framew-eac27f2b.mp3",
+    "size": 5768640,
+    "published": "2026-12-29T04:41:04.033898+00:00"
+  },
+  {
+    "key": "2612.27445",
+    "date": "2026-12-29",
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "abstract": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action model π_{0.5} and the world action model Cosmos3 on the out-of-distribution tests of LIBERO-PRO and the 120 tasks of RoboLab in simulation. In real-world evaluations across four fine-grained manipulation tasks, our method improves the performance of five models (π_{0.5}, MolmoAct2, Anchor-Align, Cosmos3-Edge, and Qwen-GR00T) spanning three architectures while incurring minimal inference overhead. We further show, through a detailed analysis, that ContrastFlow shifts action plans toward the target and reduces their variance by about half. Project Page: contrastflow.github.io",
+    "notes": "机器人策略有一个让人头疼的老问题：你在训练场景里教会了它该怎么做，但只要测试时场景稍微变化一点，它就会原地犯错。这篇论文要解决的，正是这个分布偏移下机器人动作不可靠的问题，而且它给出的解法不需要重新训练模型，不需要额外的辅助模型，只在推理阶段动一点手脚，就能让已有的策略大幅变好。",
+    "url": "https://arxiv.org/abs/2612.27445",
+    "upvotes": 4,
+    "audio": "2026-12-29-improving-generalist-policies-via-contrastive-flow-at-test-t-0a360c08.mp3",
+    "size": 3289104,
+    "published": "2026-12-29T04:37:42.332261+00:00"
+  },
+  {
+    "key": "2612.42213",
+    "date": "2026-12-29",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "abstract": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: https://ealicesora.github.io/TerraWeld/",
+    "notes": "如何把生成式AI产生的\"有缺陷的视图\"重建成一个能让你自由漫游的完整3D世界，这是TerraWeld这篇论文要正面解决的核心问题。",
+    "url": "https://arxiv.org/abs/2612.42213",
+    "upvotes": 10,
+    "audio": "2026-12-29-terraweld-persistent-3d-worlds-from-imperfect-generated-view-f15f19f0.mp3",
+    "size": 3567312,
+    "published": "2026-12-29T04:35:06.320022+00:00"
+  },
+  {
     "key": "2612.40074",
     "date": "2026-12-28",
     "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
