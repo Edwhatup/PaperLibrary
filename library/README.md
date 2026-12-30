@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-30
+
+- **TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models** · 3★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-tfm-rank-efficient-in-context-learning-to-rank-with-tabular--281c9b8d.mp3) [arXiv](https://arxiv.org/abs/2612.46070)
+- **Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices** · 4★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-probe-predict-plan-hardware-aware-test-time-scaling-on-perso-f6c02fac.mp3) [arXiv](https://arxiv.org/abs/2612.40754)
+- **Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning** · 4★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-focal-credit-assignment-for-ultra-long-horizon-agentic-reinf-a38bc84c.mp3) [arXiv](https://arxiv.org/abs/2612.37570)
+- **Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement** · 12★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-ruler-si-noise-calibrated-adaptive-validation-for-agent-self-43584300.mp3) [arXiv](https://arxiv.org/abs/2612.43788)
+- **YiMu: Direct Your Avatar in Real Time with Versatile Control** · 14★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-yimu-direct-your-avatar-in-real-time-with-versatile-control-a2c57369.mp3) [arXiv](https://arxiv.org/abs/2612.45409)
+
 ## 2026-12-29
 
 - **Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers** — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-29-unsupervised-joint-segmentation-and-decipherment-of-substitu-6466667a.mp3) [arXiv](https://arxiv.org/abs/2612.38874)

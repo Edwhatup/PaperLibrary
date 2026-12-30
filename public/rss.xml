@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models</title>
+      <description>排名系统面临一个根本性的矛盾：要给用户呈现最相关的结果，模型就需要参考尽可能多的历史数据；但处理大量历史数据的计算代价极高，尤其是当你每来一个新查询都要重新检索、重新编码一遍上下文的时候。这篇论文要解决的，正是这个在大规模搜索和推荐场景中让人头疼的效率与效果的两难困境。</description>
+      <link>https://arxiv.org/abs/2612.46070</link>
+      <guid isPermaLink="false">2026-12-30-tfm-rank-efficient-in-context-learning-to-rank-with-tabular--281c9b8d.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 03:27:14 +0000</pubDate>
+      <itunes:duration>808</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-tfm-rank-efficient-in-context-learning-to-rank-with-tabular--281c9b8d.mp3" length="4849632" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices</title>
+      <description>在个人笔记本上运行推理模型，到底应该怎么分配计算资源——用更大的模型、让模型多想一会儿、还是同时跑几个样本然后投票？这是这篇论文要解决的核心问题。</description>
+      <link>https://arxiv.org/abs/2612.40754</link>
+      <guid isPermaLink="false">2026-12-30-probe-predict-plan-hardware-aware-test-time-scaling-on-perso-f6c02fac.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 03:24:31 +0000</pubDate>
+      <itunes:duration>709</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-probe-predict-plan-hardware-aware-test-time-scaling-on-perso-f6c02fac.mp3" length="4254768" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning</title>
+      <description>训练</description>
+      <link>https://arxiv.org/abs/2612.37570</link>
+      <guid isPermaLink="false">2026-12-30-focal-credit-assignment-for-ultra-long-horizon-agentic-reinf-a38bc84c.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 03:21:45 +0000</pubDate>
+      <itunes:duration>986</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-focal-credit-assignment-for-ultra-long-horizon-agentic-reinf-a38bc84c.mp3" length="5921856" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement</title>
+      <description>语言模型智能体在迭代优化过程中，怎么判断一次修改是真的有效、还是只是随机波动带来的假象，这是一个被长期忽视却至关重要的问题。今天要讲的这篇论文叫做 Ruler-SI，全名是"Noise-Calibrated Adaptive Validation for Agent Self-Improvement"，翻译过来就是"噪声校准的自适应验证用于智能体自我改进"。它要解决的核心问题是：在有限的评估预算下，如何更聪明地决定一个候选修改版本是否值得保留。</description>
+      <link>https://arxiv.org/abs/2612.43788</link>
+      <guid isPermaLink="false">2026-12-30-ruler-si-noise-calibrated-adaptive-validation-for-agent-self-43584300.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 03:17:50 +0000</pubDate>
+      <itunes:duration>900</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-ruler-si-noise-calibrated-adaptive-validation-for-agent-self-43584300.mp3" length="5402160" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>YiMu: Direct Your Avatar in Real Time with Versatile Control</title>
+      <description>如何让一个虚拟人实时听懂你的指令、说话、做动作、还能当场换衣服换背景——这正是YiMu这篇论文要解决的核心问题。</description>
+      <link>https://arxiv.org/abs/2612.45409</link>
+      <guid isPermaLink="false">2026-12-30-yimu-direct-your-avatar-in-real-time-with-versatile-control-a2c57369.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 03:14:42 +0000</pubDate>
+      <itunes:duration>925</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-yimu-direct-your-avatar-in-real-time-with-versatile-control-a2c57369.mp3" length="5554224" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</title>
       <description>档案库里至今躺着成千上万封用代换密码写成的主题信件与外交密函，其中许多直到今天都还没有被真正读懂。自动化解密在面对没有词边界的密文时会变得异常困难。如果再碰上一个密码符号能代表多个字母、多个密码符号代表同一个字母也就是同音异义，或者夹杂着没有实际意义的空字符和词边界时，情况就会变得更加棘手。现有的自动化工具通常假设输入的密文已经是切分好的，因此很难直接处理这些错综复杂的现实情况。为了解决这一难题，这项研究提出了一种基于正则化期望最大化算法的无监督方法，能够仅仅利用密文本身以及目标语言的通用参考语料库，同时推断出密文的切分边界和解密密钥。在对七个有着已知真实解密的未切分历史密码进行测试时，这种新</description>
       <link>https://arxiv.org/abs/2612.38874</link>

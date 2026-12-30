@@ -1,5 +1,65 @@
 [
   {
+    "key": "2612.46070",
+    "date": "2026-12-30",
+    "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+    "abstract": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter and substantially reduces offline preparation costs. Across eight search and recommendation benchmarks and seven context budgets, TFM-Rank ranks first among 28 configurations with a mean NDCG@10 of 0.7167, while TFM-Rank Lite reaches 0.7082 NDCG@10 at much higher efficiency, placing both variants on the accuracy-time Pareto frontier. With TabPFN-3.5, TFM-Rank and TFM-Rank Lite rank 160 queries 7.3x and 48.7x faster than per-query retrieval, respectively.",
+    "notes": "排名系统面临一个根本性的矛盾：要给用户呈现最相关的结果，模型就需要参考尽可能多的历史数据；但处理大量历史数据的计算代价极高，尤其是当你每来一个新查询都要重新检索、重新编码一遍上下文的时候。这篇论文要解决的，正是这个在大规模搜索和推荐场景中让人头疼的效率与效果的两难困境。",
+    "url": "https://arxiv.org/abs/2612.46070",
+    "upvotes": 3,
+    "audio": "2026-12-30-tfm-rank-efficient-in-context-learning-to-rank-with-tabular--281c9b8d.mp3",
+    "size": 4849632,
+    "published": "2026-12-30T03:27:14.301435+00:00"
+  },
+  {
+    "key": "2612.40754",
+    "date": "2026-12-30",
+    "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+    "abstract": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for local use, where weight reads can dominate. We test this on Apple Silicon laptops. Across 11 configurations of Qwen3 and DeepSeek-R1-Distill (0.6B-14B parameters) on hard MATH problems, eight parallel samples cost 2.7-6.1x one sample rather than 8x. Yet for Qwen3, majority voting remains the weakest use of time: on the full MATH-500 and GPQA-Diamond, at equal wall-clock time, a larger model or longer reasoning answers more questions. To plan for a specific machine, we fit a three-term per-step cost model and transfer it with a two-minute hardware probe. Under rules fixed before data collection, the probe predicts decoding speed on three unseen Macs with 7.5-18.8% mean error, two to four times better than a bandwidth roofline. In a pre-registered test on held-out problems on an unseen 8 GB laptop, the planner's choices met every time limit on average, while choices from a Kinetics-style cost model overran the two main limits by 44-49%. Predicted times matched measured totals within 1.5%, partly because an over-prediction of decoding time (13-17%) offset the time for reading the prompt and forcing the answer, which the model omits.",
+    "notes": "在个人笔记本上运行推理模型，到底应该怎么分配计算资源——用更大的模型、让模型多想一会儿、还是同时跑几个样本然后投票？这是这篇论文要解决的核心问题。",
+    "url": "https://arxiv.org/abs/2612.40754",
+    "upvotes": 4,
+    "audio": "2026-12-30-probe-predict-plan-hardware-aware-test-time-scaling-on-perso-f6c02fac.mp3",
+    "size": 4254768,
+    "published": "2026-12-30T03:24:31.357903+00:00"
+  },
+  {
+    "key": "2612.37570",
+    "date": "2026-12-30",
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "abstract": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts inherited from preceding history and stochasticity in subsequent interactions. Empirical analysis further reveals that sharp value changes are concentrated at a small fraction of actions. Motivated by these observations, we propose FocalRL, which tackles long-horizon credit assignment through local action repair. Specifically, an LLM-based locator first identifies consequential errors in failed trajectories and generates rubrics specifying the desired corrections. Then, we restore the interaction state before each identified error and sample bounded local continuations, which are evaluated against the repair rubrics. We combine these rubric-scored local groups with outcome-scored full-trajectory groups for policy optimization, providing targeted supervision that mitigates history value offsets and reduces the influence of downstream stochasticity. Experimental results show that FocalRL outperforms GRPO and most related methods under same rollout budget on representative agentic search and coding benchmarks, including BrowseComp, GAIA, and SWE-bench Verified. Notably, our deep research agent built on Qwen3.5-9B achieves 57.9% accuracy on BrowseComp, setting a new state-of-the-art among sub-10B models. Our code is available at https://github.com/microsoft/FocalRL.",
+    "notes": "训练",
+    "url": "https://arxiv.org/abs/2612.37570",
+    "upvotes": 4,
+    "audio": "2026-12-30-focal-credit-assignment-for-ultra-long-horizon-agentic-reinf-a38bc84c.mp3",
+    "size": 5921856,
+    "published": "2026-12-30T03:21:45.156518+00:00"
+  },
+  {
+    "key": "2612.43788",
+    "date": "2026-12-30",
+    "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+    "abstract": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The project page is available at https://zmli6.github.io/project/ruler-si/.",
+    "notes": "语言模型智能体在迭代优化过程中，怎么判断一次修改是真的有效、还是只是随机波动带来的假象，这是一个被长期忽视却至关重要的问题。今天要讲的这篇论文叫做 Ruler-SI，全名是\"Noise-Calibrated Adaptive Validation for Agent Self-Improvement\"，翻译过来就是\"噪声校准的自适应验证用于智能体自我改进\"。它要解决的核心问题是：在有限的评估预算下，如何更聪明地决定一个候选修改版本是否值得保留。",
+    "url": "https://arxiv.org/abs/2612.43788",
+    "upvotes": 12,
+    "audio": "2026-12-30-ruler-si-noise-calibrated-adaptive-validation-for-agent-self-43584300.mp3",
+    "size": 5402160,
+    "published": "2026-12-30T03:17:50.550532+00:00"
+  },
+  {
+    "key": "2612.45409",
+    "date": "2026-12-30",
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.",
+    "notes": "如何让一个虚拟人实时听懂你的指令、说话、做动作、还能当场换衣服换背景——这正是YiMu这篇论文要解决的核心问题。",
+    "url": "https://arxiv.org/abs/2612.45409",
+    "upvotes": 14,
+    "audio": "2026-12-30-yimu-direct-your-avatar-in-real-time-with-versatile-control-a2c57369.mp3",
+    "size": 5554224,
+    "published": "2026-12-30T03:14:42.531019+00:00"
+  },
+  {
     "key": "2612.38874",
     "date": "2026-12-29",
     "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
