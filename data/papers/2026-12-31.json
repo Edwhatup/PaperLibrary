@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2026-12-31",
+    "arxiv_id": "2612.47191",
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/",
+    "upvotes": 10,
+    "url": "https://arxiv.org/abs/2612.47191",
+    "pdf": "https://arxiv.org/pdf/2612.47191",
+    "hf_url": "https://huggingface.co/papers/2612.47191"
+  },
+  {
+    "date": "2026-12-31",
+    "arxiv_id": "2612.47118",
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "abstract": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions.",
+    "upvotes": 3,
+    "url": "https://arxiv.org/abs/2612.47118",
+    "pdf": "https://arxiv.org/pdf/2612.47118",
+    "hf_url": "https://huggingface.co/papers/2612.47118"
+  },
+  {
+    "date": "2026-12-31",
+    "arxiv_id": "2612.44220",
+    "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+    "abstract": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious visual-text shortcuts by generating intervention-inspired training samples. To learn from the intervened data without sacrificing performance on standard tasks, we propose MISA, an audio-video MLLM-based segmentation framework. MISA aligns acoustic representations with language instructions, ensuring sensitivity to subtle acoustic cues in counterfactual scenarios while preserving robust multimodal behavior. To diagnose modality reliance, we introduce C-Ref-AVSBench, which splits test expressions into Audio-Centric, AV-Grounded, and Visual-Centric subsets. Experiments show that CATI and MISA consistently improve Audio-Centric performance, indicating more reliable use of the audio modality. Because a counterfactual pair requires several concurrent separable sources, the gains concentrate in the categories where such scenes are common, without degrading the other subsets. Project page: https://kyoyachuan.github.io/CATI/.",
+    "upvotes": 1,
+    "url": "https://arxiv.org/abs/2612.44220",
+    "pdf": "https://arxiv.org/pdf/2612.44220",
+    "hf_url": "https://huggingface.co/papers/2612.44220"
+  },
+  {
+    "date": "2026-12-31",
+    "arxiv_id": "2612.47240",
+    "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+    "abstract": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count, with the largest gain at one loop. Across 13 benchmarks, increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6, on par with a model that has almost 9x as many total parameters, while reducing output length by 44%. To improve inference efficiency, we apply last-loop KV caching, which keeps attention KV memory at its one-loop size, and self-speculative decoding, which achieves up to 1.78x the decode throughput of standard four-loop decoding using the same checkpoint. We release Dory2.0 weights in BF16, NVFP4, and GGUF formats.",
+    "upvotes": 1,
+    "url": "https://arxiv.org/abs/2612.47240",
+    "pdf": "https://arxiv.org/pdf/2612.47240",
+    "hf_url": "https://huggingface.co/papers/2612.47240"
+  },
+  {
+    "date": "2026-12-31",
+    "arxiv_id": "2612.44628",
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "abstract": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration. We further incorporate group-consistent visual augmentation to improve generalization. Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37times speedup in rollout collection and a 2.42times speedup in overall online training. Meanwhile, GoodRUA achieves success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points, respectively, while reaching 92% on LIBERO 5.0times faster. We hope that GoodRUA and our empirical findings will provide a strong foundation for future research on robot-use agents.",
+    "upvotes": 1,
+    "url": "https://arxiv.org/abs/2612.44628",
+    "pdf": "https://arxiv.org/pdf/2612.44628",
+    "hf_url": "https://huggingface.co/papers/2612.44628"
+  },
+  {
+    "date": "2026-12-31",
+    "arxiv_id": "2612.28931",
+    "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+    "abstract": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive. We present InMem, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection. During streaming, InMem detects event transitions in decoder hidden states and groups frames into event blocks with compact low-resolution caches. At query time, integrated gradients estimate each block's contribution to answer predictions and guide selection under a fixed visual token budget. For multiple-choice queries, attribution differences across candidate answers favor blocks that distinguish competing hypotheses. The same model then revisits selected source frames at higher spatial resolution with denser temporal sampling to confirm or revise its preliminary prediction. InMem thus couples compact memory with detailed evidence processing, requiring neither auxiliary representation or retrieval models nor backbone updates. Across three streaming video benchmarks and two backbones, InMem achieves the highest overall accuracy among the evaluated training-free memory baselines on StreamArena historical retrospection and S-EMBER. Ablations support the use of decoder representations and prediction attribution for memory organization and evidence selection.",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28931",
+    "pdf": "https://arxiv.org/pdf/2612.28931",
+    "hf_url": "https://huggingface.co/papers/2612.28931"
+  },
+  {
+    "date": "2026-12-31",
+    "arxiv_id": "2612.47551",
+    "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+    "abstract": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.47551",
+    "pdf": "https://arxiv.org/pdf/2612.47551",
+    "hf_url": "https://huggingface.co/papers/2612.47551"
+  }
+]

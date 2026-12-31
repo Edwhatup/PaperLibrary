@@ -8,6 +8,51 @@
     <itunes:author>Paper Library</itunes:author>
     <itunes:category text="Technology"/>
     <item>
+      <title>GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents</title>
+      <description>用强化学习来训练机器人操作智能体，听起来很美，但现实中有一个非常棘手的问题：训练效率极低。这篇论文要解决的，正是这个在机器人学习领域长期存在但还没有被系统攻克的瓶颈。</description>
+      <link>https://arxiv.org/abs/2612.44628</link>
+      <guid isPermaLink="false">2026-12-31-goodrua-a-practical-recipe-for-efficient-post-training-of-ro-d9e96279.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 03:36:16 +0000</pubDate>
+      <itunes:duration>897</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-goodrua-a-practical-recipe-for-efficient-post-training-of-ro-d9e96279.mp3" length="5384448" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Dory2.0 4B: A Looped Language Model That Teaches Itself</title>
+      <description>现在最热门的测试时计算扩展路线，基本上就是让模型输出更长的推理链，想得更多、写得更多。但这条路有一个很现实的代价：生成的token越多，推理延迟越高，KV缓存的内存占用也越大。有没有一种方式，能让模型在不增加输出长度、也不增加参数量的前提下，就地提升每个token的思考深度？这正是Dory2.0这篇论文要解决的核心问题。</description>
+      <link>https://arxiv.org/abs/2612.47240</link>
+      <guid isPermaLink="false">2026-12-31-dory2-0-4b-a-looped-language-model-that-teaches-itself-0cc98b1e.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 03:32:43 +0000</pubDate>
+      <itunes:duration>984</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-dory2-0-4b-a-looped-language-model-that-teaches-itself-0cc98b1e.mp3" length="5908176" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention</title>
+      <description>现有的音频-视觉分割模型，在面对"声音最大的物体是哪个"这类问题时，往往根本不听声音，就凭视觉和文字就给你划出一个区域来——而且这个区域还挺准的，因为训练数据里视觉和文字的配对关系太强了，模型学会了走捷径。这篇论文要解决的就是这个问题：如何让模型真的去听声音、真的用声学证据来做判断，而不是靠视觉-文字的虚假相关性蒙混过关。</description>
+      <link>https://arxiv.org/abs/2612.44220</link>
+      <guid isPermaLink="false">2026-12-31-improving-audio-grounding-in-referring-audio-visual-segmenta-674f983a.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 03:28:18 +0000</pubDate>
+      <itunes:duration>918</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-improving-audio-grounding-in-referring-audio-visual-segmenta-674f983a.mp3" length="5513472" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State</title>
+      <description>多智能体世界模型面临一个根本性的一致性难题：当两个或更多个智能体从不同位置、不同朝向观察同一个场景，并且各自预测这个场景接下来如何演化时，它们的预测结果往往会产生矛盾。某个路口在智能体A的视频里有一根路灯柱，在智能体B的视频里却凭空消失了；某栋建筑物的外立面在一个视角里离路边很远，在另一个视角里却贴得很近。这种矛盾不是因为各自的预测质量不好，而是因为每个视角只覆盖了场景的一部分，彼此看不到的区域就各自发挥，自然就出现了分歧。这篇论文想解决的核心问题，就是在多智能体视频生成的过程中，如何让所有智能体的预测保持全局一致性。</description>
+      <link>https://arxiv.org/abs/2612.47118</link>
+      <guid isPermaLink="false">2026-12-31-panoexchange-consistent-multi-agent-world-modeling-with-a-sh-6cc46b8c.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 03:24:36 +0000</pubDate>
+      <itunes:duration>867</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-panoexchange-consistent-multi-agent-world-modeling-with-a-sh-6cc46b8c.mp3" length="5206896" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
+      <description>现有的统一多模态模型在精细图像生成和编辑方面有一个非常顽固的痛点：你让它生成一张照片放在画面左侧特定位置，它可能把照片生成得太大、位置也完全不对；你让它把某个物体缩小一半移到右边，它要么不动、要么把整张图改得面目全非。这个问题背后的根本原因，不是模型"不懂"你的指令，而是模型内部有一道能力断层——理解塔和生成塔之间的信息没有被有效打通。</description>
+      <link>https://arxiv.org/abs/2612.47191</link>
+      <guid isPermaLink="false">2026-12-31-precisegen-enabling-precise-image-generation-and-editing-in--9e7180d3.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 03:21:26 +0000</pubDate>
+      <itunes:duration>816</itunes:duration>
+      <enclosure url="https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-precisegen-enabling-precise-image-generation-and-editing-in--9e7180d3.mp3" length="4901760" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models</title>
       <description>排名系统面临一个根本性的矛盾：要给用户呈现最相关的结果，模型就需要参考尽可能多的历史数据；但处理大量历史数据的计算代价极高，尤其是当你每来一个新查询都要重新检索、重新编码一遍上下文的时候。这篇论文要解决的，正是这个在大规模搜索和推荐场景中让人头疼的效率与效果的两难困境。</description>
       <link>https://arxiv.org/abs/2612.46070</link>

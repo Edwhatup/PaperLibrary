@@ -3,6 +3,14 @@
 📻 播客订阅源（RSS）：`https://edwhatup.github.io/PaperLibrary/rss.xml`
 
 
+## 2026-12-31
+
+- **GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-goodrua-a-practical-recipe-for-efficient-post-training-of-ro-d9e96279.mp3) [arXiv](https://arxiv.org/abs/2612.44628)
+- **Dory2.0 4B: A Looped Language Model That Teaches Itself** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-dory2-0-4b-a-looped-language-model-that-teaches-itself-0cc98b1e.mp3) [arXiv](https://arxiv.org/abs/2612.47240)
+- **Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention** · 1★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-improving-audio-grounding-in-referring-audio-visual-segmenta-674f983a.mp3) [arXiv](https://arxiv.org/abs/2612.44220)
+- **PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State** · 3★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-panoexchange-consistent-multi-agent-world-modeling-with-a-sh-6cc46b8c.mp3) [arXiv](https://arxiv.org/abs/2612.47118)
+- **PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models** · 10★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-31-precisegen-enabling-precise-image-generation-and-editing-in--9e7180d3.mp3) [arXiv](https://arxiv.org/abs/2612.47191)
+
 ## 2026-12-30
 
 - **TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models** · 3★ — [🔊 音频](https://edwhatup.github.io/PaperLibrary/audio/2026-12-30-tfm-rank-efficient-in-context-learning-to-rank-with-tabular--281c9b8d.mp3) [arXiv](https://arxiv.org/abs/2612.46070)
